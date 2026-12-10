@@ -1,0 +1,986 @@
+transaction_id,transaction_date,month,description,amount,transaction_type,payment_method,category,merchant
+TXN20250001,2025-01-01,2025-01,Zomato snacks delivery,398.2,Expense,Credit Card,Food,Zomato
+TXN20250002,2025-01-01,2025-01,Practo clinic booking,1357.72,Expense,Cash,Healthcare,Practo
+TXN20250003,2025-01-01,2025-01,Monthly house rent transfer,18500.0,Expense,UPI,Rent,NoBroker Pay
+TXN20250004,2025-01-01,2025-01,Amazon electronics accessory,1080.88,Expense,Debit Card,Shopping,Amazon India
+TXN20250005,2025-01-01,2025-01,MISC CARD SWIPE TXN 9012,1048.57,Expense,Debit Card,Uncategorised,Misc Vendor
+TXN20250006,2025-01-02,2025-01,Blinkit daily essentials,391.77,Expense,Unknown,Food,Blinkit
+TXN20250007,2025-01-03,2025-01,Amazon Prime subscription,670.61,Expense,UPI,Entertainment,Amazon Prime
+TXN20250008,2025-01-03,2025-01,Haldiram's family meal,507.72,Expense,UPI,Food,Haldiram's
+TXN20250009,2025-01-03,2025-01,Ola city ride,633.66,Expense,Credit Card,Travel,Ola Cabs
+TXN20250010,2025-01-04,2025-01,BookMyShow movie tickets,757.37,Expense,UPI,Entertainment,BookMyShow
+TXN20250011,2025-01-04,2025-01,DMart monthly groceries,403.43,Expense,UPI,Food,DMart
+TXN20250012,2025-01-04,2025-01,Metro smart card recharge,894.97,Expense,Cash,Travel,Delhi Metro
+TXN20250013,2025-01-04,2025-01,Uber cab commute,962.98,Expense,Credit Card,Travel,Uber India
+TXN20250014,2025-01-05,2025-01,BigBasket weekly groceries,488.12,Expense,Credit Card,Food,BigBasket
+TXN20250015,2025-01-05,2025-01,DMart monthly groceries,457.0,Expense,UPI,Food,DMart
+TXN20250016,2025-01-06,2025-01,Refund - Myntra size exchange return,1013.22,Refund,Debit Card,Shopping,Myntra
+TXN20250017,2025-01-06,2025-01,Uber auto ride,1208.7,Expense,Credit Card,Travel,Uber India
+TXN20250018,2025-01-06,2025-01,ATM CASH WDL CHG 0412,436.18,Expense,UPI,Uncategorised,ATM Cash
+TXN20250019,2025-01-08,2025-01,Refund - Uber fare adjustment credit,91.65,Refund,UPI,Travel,Uber India
+TXN20250020,2025-01-09,2025-01,BigBasket fruits and vegetables,401.78,Expense,UPI,Food,BigBasket
+TXN20250021,2025-01-09,2025-01,Blinkit quick groceries,279.9,Expense,UPI,Food,Blinkit
+TXN20250022,2025-01-09,2025-01,Practo doctor consultation,245.24,Expense,UPI,Healthcare,Practo
+TXN20250023,2025-01-09,2025-01,Uber auto ride,529.93,Expense,Cash,Travel,Uber India
+TXN20250024,2025-01-10,2025-01,Chai Point evening order,495.04,Expense,UPI,Food,Chai Point
+TXN20250025,2025-01-11,2025-01,Reliance Digital cables,431.51,Expense,UPI,Shopping,Reliance Digital
+TXN20250026,2025-01-12,2025-01,Zomato snacks delivery,135.19,Expense,UPI,Food,Zomato
+TXN20250027,2025-01-12,2025-01,1mg health checkup,1295.12,Expense,Credit Card,Healthcare,Tata 1mg
+TXN20250028,2025-01-13,2025-01,Swiggy food order,523.77,Expense,Credit Card,Food,Swiggy
+TXN20250029,2025-01-14,2025-01,Chai Point tea and snacks,466.65,Expense,Debit Card,Food,Chai Point
+TXN20250030,2025-01-14,2025-01,Reliance Digital cables,614.5,Expense,UPI,Shopping,Reliance Digital
+TXN20250031,2025-01-14,2025-01,Ola office cab,295.86,Expense,UPI,Travel,Ola Cabs
+TXN20250032,2025-01-14,2025-01,Uber auto ride,877.14,Expense,UPI,Travel,Uber India
+TXN20250033,2025-01-14,2025-01,QR PAY MERCHANT 3182,2268.42,Expense,UPI,Uncategorised,QR Merchant
+TXN20250034,2025-01-15,2025-01,Myntra footwear order,1742.72,Expense,Debit Card,Shopping,Myntra
+TXN20250035,2025-01-17,2025-01,BigBasket fruits and vegetables,198.43,Expense,Cash,Food,BigBasket
+TXN20250036,2025-01-17,2025-01,Haldiram's sweets and snacks,604.82,Expense,Credit Card,Food,Haldiram's
+TXN20250037,2025-01-18,2025-01,BigBasket weekly groceries,605.48,Expense,UPI,Food,BigBasket
+TXN20250038,2025-01-18,2025-01,Document courier charges,267.75,Expense,UPI,Others,BlueDart
+TXN20250039,2025-01-18,2025-01,Reliance Digital gadget purchase,442.59,Expense,UPI,Shopping,Reliance Digital
+TXN20250040,2025-01-19,2025-01,Blinkit daily essentials,209.3,Expense,UPI,Food,Blinkit
+TXN20250041,2025-01-19,2025-01,Chai Point evening order,483.39,Expense,UPI,Food,Chai Point
+TXN20250042,2025-01-19,2025-01,Indane LPG cylinder refill,1309.51,Expense,UPI,Utilities,Indane Gas
+TXN20250043,2025-01-20,2025-01,Coursera data analytics track,1692.14,Expense,Debit Card,Education,Coursera
+TXN20250044,2025-01-20,2025-01,Swiggy lunch delivery,241.16,Expense,Debit Card,Food,Swiggy
+TXN20250045,2025-01-21,2025-01,Netflix monthly subscription,388.32,Expense,UPI,Entertainment,Netflix India
+TXN20250046,2025-01-22,2025-01,Amazon home essentials,356.29,Expense,UPI,Shopping,Amazon India
+TXN20250047,2025-01-23,2025-01,Spotify music plan,991.17,Expense,UPI,Entertainment,Spotify India
+TXN20250048,2025-01-23,2025-01,Flipkart kitchenware,1382.9,Expense,Debit Card,Shopping,Flipkart
+TXN20250049,2025-01-24,2025-01,DMart household food items,406.01,Expense,Credit Card,Food,DMart
+TXN20250050,2025-01-24,2025-01,Haldiram's sweets and snacks,157.15,Expense,UPI,Food,Haldiram's
+TXN20250051,2025-01-24,2025-01,Haldiram's family meal,408.93,Expense,UPI,Food,Haldiram's
+TXN20250052,2025-01-24,2025-01,IndianOil highway fuel,413.71,Expense,Debit Card,Travel,IndianOil
+TXN20250053,2025-01-25,2025-01,Haldiram's family meal,449.69,Expense,Credit Card,Food,Haldiram's
+TXN20250054,2025-01-25,2025-01,Amazon electronics accessory,978.99,Expense,UPI,Shopping,Amazon India
+TXN20250055,2025-01-27,2025-01,Zomato dinner order,285.27,Expense,UPI,Food,Zomato
+TXN20250056,2025-01-27,2025-01,Metro smart card recharge,122.73,Expense,Cash,Travel,Delhi Metro
+TXN20250057,2025-01-28,2025-01,Haldiram's family meal,497.46,Expense,Cash,Food,Haldiram's
+TXN20250058,2025-01-28,2025-01,BESCOM electricity bill,375.84,Expense,UPI,Utilities,BESCOM
+TXN20250059,2025-01-29,2025-01,BigBasket weekly groceries,325.01,Expense,Cash,Food,Unknown Merchant
+TXN20250060,2025-01-29,2025-01,Blinkit quick groceries,193.93,Expense,Cash,Food,Blinkit
+TXN20250061,2025-01-29,2025-01,Chai Point tea and snacks,447.35,Expense,UPI,Food,Chai Point
+TXN20250062,2025-01-29,2025-01,Haldiram's sweets and snacks,194.82,Expense,UPI,Food,Haldiram's
+TXN20250063,2025-01-29,2025-01,Refund - Tata 1mg out-of-stock medicine,904.55,Refund,UPI,Healthcare,Tata 1mg
+TXN20250064,2025-01-29,2025-01,Ajio apparel shopping,1058.85,Expense,Debit Card,Shopping,Ajio
+TXN20250065,2025-01-29,2025-01,Amazon electronics accessory,1196.65,Expense,UPI,Shopping,Amazon India
+TXN20250066,2025-01-29,2025-01,Metro daily travel,656.88,Expense,Credit Card,Travel,Delhi Metro
+TXN20250067,2025-01-30,2025-01,Unacademy test series,1434.86,Expense,Debit Card,Education,Unacademy
+TXN20250068,2025-01-30,2025-01,Zomato dinner order,329.62,Expense,UPI,Food,Zomato
+TXN20250069,2025-01-31,2025-01,Zomato dinner order,281.91,Expense,UPI,Food,Zomato
+TXN20250070,2025-01-31,2025-01,Flipkart mobile accessory,1041.51,Expense,Debit Card,Shopping,Flipkart
+TXN20250071,2025-01-31,2025-01,IndianOil highway fuel,251.95,Expense,UPI,Travel,IndianOil
+TXN20250072,2025-01-31,2025-01,IMPS/REF/771230/PAYMENT,538.18,Expense,Credit Card,Uncategorised,IMPS Transfer
+TXN20250073,2025-01-31,2025-01,Month-end electricity and utility settlement,2359.14,Expense,UPI,Utilities,Tata Power
+TXN20250074,2025-02-01,2025-02,Netflix streaming plan,376.3,Expense,UPI,Entertainment,Netflix India
+TXN20250075,2025-02-01,2025-02,BigBasket weekly groceries,217.55,Expense,Debit Card,Food,BigBasket
+TXN20250076,2025-02-01,2025-02,Monthly house rent transfer,18500.0,Expense,Debit Card,Rent,NoBroker Pay
+TXN20250077,2025-02-02,2025-02,Swiggy food order,422.51,Expense,Credit Card,Food,Swiggy
+TXN20250078,2025-02-02,2025-02,Myntra clothing purchase,1459.84,Expense,UPI,Shopping,Myntra
+TXN20250079,2025-02-02,2025-02,Airtel prepaid recharge,482.33,Expense,UPI,Utilities,Airtel
+TXN20250080,2025-02-03,2025-02,IndianOil highway fuel,837.17,Expense,UPI,Travel,IndianOil
+TXN20250081,2025-02-04,2025-02,Udemy Power BI bootcamp,1717.8,Expense,Debit Card,Education,Udemy
+TXN20250082,2025-02-04,2025-02,BookMyShow movie tickets,363.93,Expense,UPI,Entertainment,BookMyShow
+TXN20250083,2025-02-04,2025-02,DMart household food items,315.65,Expense,Cash,Food,DMart
+TXN20250084,2025-02-04,2025-02,POS PURCHASE LOCAL MART 4412,1789.53,Expense,Credit Card,Uncategorised,Local Store
+TXN20250085,2025-02-05,2025-02,Chai Point tea and snacks,530.68,Expense,Debit Card,Food,Chai Point
+TXN20250086,2025-02-05,2025-02,Swiggy food order,120.63,Expense,Credit Card,Food,Swiggy
+TXN20250087,2025-02-05,2025-02,Uber auto ride,247.03,Expense,UPI,Travel,Uber India
+TXN20250088,2025-02-06,2025-02,BigBasket weekly groceries,579.91,Expense,UPI,Food,BigBasket
+TXN20250089,2025-02-06,2025-02,Decathlon fitness apparel,1495.85,Expense,UPI,Shopping,Decathlon India
+TXN20250090,2025-02-07,2025-02,BookMyShow movie tickets,828.56,Expense,Cash,Entertainment,BookMyShow
+TXN20250091,2025-02-07,2025-02,Blinkit daily essentials,406.61,Expense,Debit Card,Food,Blinkit
+TXN20250092,2025-02-07,2025-02,Chai Point evening order,331.09,Expense,UPI,Food,Chai Point
+TXN20250093,2025-02-07,2025-02,Refund - Zomato cancelled restaurant order,374.6,Refund,UPI,Food,Zomato
+TXN20250094,2025-02-07,2025-02,Refund - Myntra size exchange return,1413.35,Refund,Debit Card,Shopping,Myntra
+TXN20250095,2025-02-08,2025-02,Coursera monthly certificate,1317.34,Expense,Credit Card,Education,Coursera
+TXN20250096,2025-02-08,2025-02,BigBasket fruits and vegetables,244.8,Expense,Credit Card,Food,BigBasket
+TXN20250097,2025-02-08,2025-02,DMart monthly groceries,565.42,Expense,UPI,Food,DMart
+TXN20250098,2025-02-09,2025-02,Swiggy Instamart groceries,496.4,Expense,Debit Card,Food,Swiggy
+TXN20250099,2025-02-10,2025-02,PVR movie and popcorn,849.79,Expense,UPI,Entertainment,PVR Cinemas
+TXN20250100,2025-02-10,2025-02,Blinkit daily essentials,438.23,Expense,UPI,Food,Blinkit
+TXN20250101,2025-02-10,2025-02,Refund - Swiggy missing item adjustment,373.25,Refund,UPI,Food,Swiggy
+TXN20250102,2025-02-11,2025-02,Chai Point evening order,446.94,Expense,Credit Card,Food,Chai Point
+TXN20250103,2025-02-11,2025-02,Monthly power bill payment,741.25,Expense,UPI,Utilities,Tata Power
+TXN20250104,2025-02-12,2025-02,Unacademy test series,937.51,Expense,UPI,Education,Unacademy
+TXN20250105,2025-02-12,2025-02,Amazon Prime subscription,568.0,Expense,UPI,Entertainment,Amazon Prime
+TXN20250106,2025-02-13,2025-02,Blinkit quick groceries,183.59,Expense,Debit Card,Food,Blinkit
+TXN20250107,2025-02-13,2025-02,Zomato snacks delivery,165.97,Expense,Debit Card,Food,Zomato
+TXN20250108,2025-02-13,2025-02,Dr Lal PathLabs blood test,1357.55,Expense,Debit Card,Healthcare,Dr Lal PathLabs
+TXN20250109,2025-02-13,2025-02,Ajio apparel shopping,1327.52,Expense,UPI,Shopping,Ajio
+TXN20250110,2025-02-13,2025-02,Metro daily travel,137.21,Expense,Credit Card,Travel,Delhi Metro
+TXN20250111,2025-02-13,2025-02,Metro smart card recharge,1229.0,Expense,UPI,Travel,Delhi Metro
+TXN20250112,2025-02-13,2025-02,IndianOil petrol refill,1122.35,Expense,Credit Card,Travel,IndianOil
+TXN20250113,2025-02-13,2025-02,Uber cab commute,476.8,Expense,Debit Card,Travel,Uber India
+TXN20250114,2025-02-15,2025-02,Flipkart mobile accessory,1166.91,Expense,Credit Card,Shopping,Flipkart
+TXN20250115,2025-02-16,2025-02,Key maker and repairs,136.19,Expense,UPI,Others,Local Service
+TXN20250116,2025-02-16,2025-02,IRCTC train ticket booking,665.4,Expense,UPI,Travel,IRCTC
+TXN20250117,2025-02-17,2025-02,Amazon home essentials,450.01,Expense,UPI,Shopping,Amazon India
+TXN20250118,2025-02-18,2025-02,Haldiram's family meal,412.38,Expense,UPI,Food,Haldiram's
+TXN20250119,2025-02-18,2025-02,Zomato Gold dining,318.59,Expense,Debit Card,Food,Zomato
+TXN20250120,2025-02-18,2025-02,IndiGo domestic flight booking,139.64,Expense,UPI,Travel,IndiGo Airlines
+TXN20250121,2025-02-18,2025-02,IndiGo web check-in baggage,350.77,Expense,UPI,Travel,IndiGo Airlines
+TXN20250122,2025-02-18,2025-02,QR PAY MERCHANT 3182,1291.39,Expense,Cash,Uncategorised,QR Merchant
+TXN20250123,2025-02-19,2025-02,Swiggy food order,553.6,Expense,UPI,Food,Swiggy
+TXN20250124,2025-02-20,2025-02,Nykaa personal care order,675.68,Expense,Debit Card,Shopping,Nykaa
+TXN20250125,2025-02-20,2025-02,Reliance Digital cables,1675.06,Expense,Credit Card,Shopping,Reliance Digital
+TXN20250126,2025-02-20,2025-02,IndiGo domestic flight booking,1102.23,Expense,Credit Card,Travel,IndiGo Airlines
+TXN20250127,2025-02-21,2025-02,INOX weekend cinema,1049.92,Expense,UPI,Entertainment,INOX Movies
+TXN20250128,2025-02-22,2025-02,Chai Point tea and snacks,276.68,Expense,UPI,Food,Chai Point
+TXN20250129,2025-02-22,2025-02,Myntra clothing purchase,1477.64,Expense,Credit Card,Shopping,Myntra
+TXN20250130,2025-02-22,2025-02,IRCTC train ticket booking,1184.59,Expense,Debit Card,Travel,IRCTC
+TXN20250131,2025-02-23,2025-02,Chai Point evening order,440.12,Expense,UPI,Food,Chai Point
+TXN20250132,2025-02-24,2025-02,Blinkit quick groceries,138.54,Expense,UPI,Food,Blinkit
+TXN20250133,2025-02-24,2025-02,Chai Point evening order,508.62,Expense,Cash,Food,Chai Point
+TXN20250134,2025-02-24,2025-02,DMart monthly groceries,555.96,Expense,UPI,Food,DMart
+TXN20250135,2025-02-25,2025-02,No Description,1234.09,Expense,UPI,Shopping,Flipkart
+TXN20250136,2025-02-26,2025-02,BigBasket weekly groceries,102.59,Expense,UPI,Food,BigBasket
+TXN20250137,2025-02-26,2025-02,Blinkit daily essentials,513.21,Expense,Credit Card,Food,Blinkit
+TXN20250138,2025-02-26,2025-02,DMart monthly groceries,244.09,Expense,UPI,Food,DMart
+TXN20250139,2025-02-26,2025-02,Decathlon sports gear,1417.63,Expense,UPI,Shopping,Decathlon India
+TXN20250140,2025-02-26,2025-02,IndianOil highway fuel,727.39,Expense,Credit Card,Travel,IndianOil
+TXN20250141,2025-02-27,2025-02,DMart monthly groceries,543.64,Expense,UPI,Food,DMart
+TXN20250142,2025-02-27,2025-02,Refund - Amazon India returned item,706.05,Refund,Credit Card,Shopping,Amazon India
+TXN20250143,2025-02-27,2025-02,Nykaa grooming kit,925.1,Expense,Credit Card,Shopping,Nykaa
+TXN20250144,2025-02-28,2025-02,Haldiram's sweets and snacks,352.92,Expense,UPI,Food,Haldiram's
+TXN20250145,2025-02-28,2025-02,Nykaa grooming kit,325.33,Expense,UPI,Shopping,Nykaa
+TXN20250146,2025-02-28,2025-02,Month-end electricity and utility settlement,1437.52,Expense,UPI,Utilities,Tata Power
+TXN20250147,2025-03-01,2025-03,Zomato dinner order,173.86,Expense,UPI,Food,Zomato
+TXN20250148,2025-03-01,2025-03,Apollo wellness purchase,366.27,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250149,2025-03-01,2025-03,Monthly house rent transfer,18500.0,Expense,UPI,Rent,NoBroker Pay
+TXN20250150,2025-03-03,2025-03,BigBasket weekly groceries,523.94,Expense,UPI,Food,BigBasket
+TXN20250151,2025-03-03,2025-03,Blinkit daily essentials,539.93,Expense,Unknown,Food,Blinkit
+TXN20250152,2025-03-03,2025-03,DMart monthly groceries,417.78,Expense,UPI,Food,DMart
+TXN20250153,2025-03-03,2025-03,Ajio casual wear,1000.71,Expense,UPI,Shopping,Ajio
+TXN20250154,2025-03-04,2025-03,Blinkit daily essentials,226.29,Expense,UPI,Food,Blinkit
+TXN20250155,2025-03-04,2025-03,Haldiram's family meal,424.45,Expense,Credit Card,Food,Haldiram's
+TXN20250156,2025-03-04,2025-03,PharmEasy prescription refill,1120.8,Expense,UPI,Healthcare,PharmEasy
+TXN20250157,2025-03-07,2025-03,Blinkit daily essentials,380.13,Expense,UPI,Food,Blinkit
+TXN20250158,2025-03-07,2025-03,IRCTC Tatkal reservation,835.51,Expense,Credit Card,Travel,IRCTC
+TXN20250159,2025-03-08,2025-03,Unacademy test series,1170.88,Expense,Debit Card,Education,Unacademy
+TXN20250160,2025-03-09,2025-03,INOX weekend cinema,216.42,Expense,Credit Card,Entertainment,INOX Movies
+TXN20250161,2025-03-09,2025-03,DMart monthly groceries,183.43,Expense,Credit Card,Food,DMart
+TXN20250162,2025-03-09,2025-03,Registered parcel fee,937.84,Expense,UPI,Others,India Post
+TXN20250163,2025-03-09,2025-03,Myntra footwear order,356.77,Expense,UPI,Shopping,Myntra
+TXN20250164,2025-03-10,2025-03,BigBasket fruits and vegetables,544.49,Expense,Cash,Food,BigBasket
+TXN20250165,2025-03-10,2025-03,Zomato snacks delivery,104.58,Expense,UPI,Food,Zomato
+TXN20250166,2025-03-10,2025-03,Monthly power bill payment,1407.56,Expense,UPI,Utilities,Tata Power
+TXN20250167,2025-03-11,2025-03,Chai Point evening order,309.77,Expense,Credit Card,Food,Chai Point
+TXN20250168,2025-03-11,2025-03,Haldiram's sweets and snacks,261.65,Expense,UPI,Food,Haldiram's
+TXN20250169,2025-03-11,2025-03,Zomato snacks delivery,194.54,Expense,Credit Card,Food,Zomato
+TXN20250170,2025-03-11,2025-03,Myntra footwear order,1255.2,Expense,Credit Card,Shopping,Myntra
+TXN20250171,2025-03-11,2025-03,IndianOil petrol refill,623.98,Expense,UPI,Travel,IndianOil
+TXN20250172,2025-03-12,2025-03,IndiGo web check-in baggage,572.43,Expense,UPI,Travel,IndiGo Airlines
+TXN20250173,2025-03-13,2025-03,Coursera monthly certificate,670.53,Expense,Debit Card,Education,Coursera
+TXN20250174,2025-03-13,2025-03,Refund - Amazon India returned item,2713.2,Refund,Credit Card,Shopping,Amazon India
+TXN20250175,2025-03-13,2025-03,Tata Power electricity bill,1624.03,Expense,UPI,Utilities,Tata Power
+TXN20250176,2025-03-14,2025-03,Ajio casual wear,1703.58,Expense,UPI,Shopping,Ajio
+TXN20250177,2025-03-14,2025-03,Ola office cab,445.33,Expense,UPI,Travel,Ola Cabs
+TXN20250178,2025-03-14,2025-03,QR PAY MERCHANT 3182,1496.58,Expense,UPI,Uncategorised,QR Merchant
+TXN20250179,2025-03-15,2025-03,Prime Video rental,932.6,Expense,Credit Card,Entertainment,Amazon Prime
+TXN20250180,2025-03-15,2025-03,DMart monthly groceries,389.99,Expense,UPI,Food,DMart
+TXN20250181,2025-03-15,2025-03,Zomato Gold dining,337.09,Expense,Debit Card,Food,Zomato
+TXN20250182,2025-03-15,2025-03,Parking charges,987.34,Expense,UPI,Others,Society Maintenance
+TXN20250183,2025-03-15,2025-03,Uber auto ride,1290.4,Expense,Credit Card,Travel,Uber India
+TXN20250184,2025-03-15,2025-03,Monthly power bill payment,1044.64,Expense,UPI,Utilities,Tata Power
+TXN20250185,2025-03-16,2025-03,Parking charges,375.0,Expense,UPI,Others,Society Maintenance
+TXN20250186,2025-03-16,2025-03,Rapido short commute,575.21,Expense,UPI,Travel,Rapido
+TXN20250187,2025-03-16,2025-03,Indane gas booking,1467.97,Expense,UPI,Utilities,Indane Gas
+TXN20250188,2025-03-17,2025-03,Spotify Premium monthly,595.29,Expense,UPI,Entertainment,Spotify India
+TXN20250189,2025-03-17,2025-03,Reliance Digital gadget purchase,1394.66,Expense,UPI,Shopping,Reliance Digital
+TXN20250190,2025-03-18,2025-03,Zomato snacks delivery,438.54,Expense,UPI,Food,Zomato
+TXN20250191,2025-03-18,2025-03,Zomato snacks delivery,176.9,Expense,UPI,Food,Zomato
+TXN20250192,2025-03-19,2025-03,Blinkit daily essentials,331.03,Expense,Credit Card,Food,Blinkit
+TXN20250193,2025-03-19,2025-03,Nykaa grooming kit,1624.11,Expense,UPI,Shopping,Nykaa
+TXN20250194,2025-03-20,2025-03,Blinkit daily essentials,211.69,Expense,UPI,Food,Blinkit
+TXN20250195,2025-03-20,2025-03,Reliance Digital gadget purchase,1584.13,Expense,Credit Card,Shopping,Reliance Digital
+TXN20250196,2025-03-20,2025-03,Refund - Uber fare adjustment credit,106.0,Refund,UPI,Travel,Uber India
+TXN20250197,2025-03-21,2025-03,Zomato snacks delivery,175.11,Expense,UPI,Food,Zomato
+TXN20250198,2025-03-21,2025-03,Decathlon sports gear,887.71,Expense,UPI,Shopping,Decathlon India
+TXN20250199,2025-03-21,2025-03,Refund - Myntra size exchange return,1420.23,Refund,Debit Card,Shopping,Myntra
+TXN20250200,2025-03-22,2025-03,Dr Lal PathLabs blood test,952.7,Expense,UPI,Healthcare,Dr Lal PathLabs
+TXN20250201,2025-03-23,2025-03,BigBasket fruits and vegetables,423.22,Expense,Credit Card,Food,BigBasket
+TXN20250202,2025-03-23,2025-03,DMart monthly groceries,130.25,Expense,UPI,Food,DMart
+TXN20250203,2025-03-23,2025-03,Ajio casual wear,686.89,Expense,UPI,Shopping,Ajio
+TXN20250204,2025-03-23,2025-03,Myntra footwear order,436.53,Expense,Debit Card,Shopping,Unknown Merchant
+TXN20250205,2025-03-23,2025-03,Rapido bike taxi,1210.31,Expense,UPI,Travel,Rapido
+TXN20250206,2025-03-23,2025-03,No Description,1091.86,Expense,UPI,Travel,Uber India
+TXN20250207,2025-03-23,2025-03,Jio mobile recharge,357.97,Expense,Credit Card,Utilities,Jio Fiber
+TXN20250208,2025-03-25,2025-03,Blinkit quick groceries,616.72,Expense,UPI,Food,Blinkit
+TXN20250209,2025-03-25,2025-03,Swiggy food order,468.84,Expense,UPI,Food,Swiggy
+TXN20250210,2025-03-26,2025-03,Coursera monthly certificate,1222.84,Expense,Debit Card,Education,Coursera
+TXN20250211,2025-03-26,2025-03,Registered parcel fee,446.82,Expense,UPI,Others,India Post
+TXN20250212,2025-03-26,2025-03,Metro smart card recharge,95.8,Expense,Debit Card,Travel,Delhi Metro
+TXN20250213,2025-03-26,2025-03,IRCTC train ticket booking,1131.39,Expense,UPI,Travel,IRCTC
+TXN20250214,2025-03-27,2025-03,Myntra clothing purchase,386.99,Expense,Cash,Shopping,Myntra
+TXN20250215,2025-03-27,2025-03,IndiGo web check-in baggage,417.39,Expense,Cash,Travel,IndiGo Airlines
+TXN20250216,2025-03-28,2025-03,BookMyShow weekend show,162.83,Expense,UPI,Entertainment,BookMyShow
+TXN20250217,2025-03-28,2025-03,Netflix streaming plan,734.5,Expense,Credit Card,Entertainment,Netflix India
+TXN20250218,2025-03-28,2025-03,Blinkit quick groceries,601.37,Expense,UPI,Food,Blinkit
+TXN20250219,2025-03-29,2025-03,INOX movie booking,1008.68,Expense,Debit Card,Entertainment,INOX Movies
+TXN20250220,2025-03-30,2025-03,BigBasket weekly groceries,498.87,Expense,UPI,Food,BigBasket
+TXN20250221,2025-03-30,2025-03,Decathlon fitness apparel,1142.57,Expense,Credit Card,Shopping,Decathlon India
+TXN20250222,2025-03-30,2025-03,Ola city ride,743.57,Expense,UPI,Travel,Ola Cabs
+TXN20250223,2025-03-31,2025-03,Chai Point tea and snacks,161.93,Expense,Credit Card,Food,Chai Point
+TXN20250224,2025-03-31,2025-03,Chai Point tea and snacks,409.2,Expense,Credit Card,Food,Chai Point
+TXN20250225,2025-03-31,2025-03,Haldiram's family meal,250.4,Expense,Credit Card,Food,Haldiram's
+TXN20250226,2025-03-31,2025-03,Month-end electricity and utility settlement,1812.54,Expense,UPI,Utilities,Tata Power
+TXN20250227,2025-04-01,2025-04,Monthly house rent transfer,18500.0,Expense,Debit Card,Rent,NoBroker Pay
+TXN20250228,2025-04-01,2025-04,BESCOM electricity bill,490.67,Expense,Debit Card,Utilities,BESCOM
+TXN20250229,2025-04-02,2025-04,BookMyShow movie tickets,289.18,Expense,Unknown,Entertainment,BookMyShow
+TXN20250230,2025-04-02,2025-04,Swiggy lunch delivery,547.14,Expense,Credit Card,Food,Swiggy
+TXN20250231,2025-04-02,2025-04,Diagnostic lab screening,243.7,Expense,Credit Card,Healthcare,Dr Lal PathLabs
+TXN20250232,2025-04-02,2025-04,Nykaa grooming kit,937.06,Expense,Cash,Shopping,Nykaa
+TXN20250233,2025-04-03,2025-04,Online workshop fee,1689.47,Expense,Credit Card,Education,Unacademy
+TXN20250234,2025-04-03,2025-04,Chai Point evening order,574.24,Expense,UPI,Food,Chai Point
+TXN20250235,2025-04-03,2025-04,Urban Company home cleaning,677.67,Expense,UPI,Others,Urban Company
+TXN20250236,2025-04-03,2025-04,IndiGo web check-in baggage,143.25,Expense,Credit Card,Travel,IndiGo Airlines
+TXN20250237,2025-04-04,2025-04,BigBasket fruits and vegetables,483.14,Expense,UPI,Food,BigBasket
+TXN20250238,2025-04-04,2025-04,Haldiram's sweets and snacks,112.7,Expense,UPI,Food,Haldiram's
+TXN20250239,2025-04-04,2025-04,Ola office cab,494.14,Expense,Debit Card,Travel,Ola Cabs
+TXN20250240,2025-04-05,2025-04,Chai Point tea and snacks,107.31,Expense,UPI,Food,Chai Point
+TXN20250241,2025-04-05,2025-04,Ajio apparel shopping,1598.9,Expense,UPI,Shopping,Ajio
+TXN20250242,2025-04-05,2025-04,Reliance Digital gadget purchase,665.91,Expense,Cash,Shopping,Reliance Digital
+TXN20250243,2025-04-05,2025-04,Reliance Digital cables,273.67,Expense,UPI,Shopping,Reliance Digital
+TXN20250244,2025-04-05,2025-04,Metro smart card recharge,983.29,Expense,UPI,Travel,Delhi Metro
+TXN20250245,2025-04-05,2025-04,Metro daily travel,884.73,Expense,UPI,Travel,Delhi Metro
+TXN20250246,2025-04-05,2025-04,ATM CASH WDL CHG 0412,1946.36,Expense,Credit Card,Uncategorised,ATM Cash
+TXN20250247,2025-04-06,2025-04,Airtel postpaid mobile bill,807.24,Expense,UPI,Utilities,Airtel
+TXN20250248,2025-04-07,2025-04,Spotify Premium monthly,155.93,Expense,UPI,Entertainment,Spotify India
+TXN20250249,2025-04-07,2025-04,DMart monthly groceries,117.05,Expense,Credit Card,Food,DMart
+TXN20250250,2025-04-08,2025-04,Prime Video rental,623.77,Expense,UPI,Entertainment,Amazon Prime
+TXN20250251,2025-04-08,2025-04,Amazon India online order,272.29,Expense,Credit Card,Shopping,Amazon India
+TXN20250252,2025-04-09,2025-04,Blinkit quick groceries,608.09,Expense,Debit Card,Food,Blinkit
+TXN20250253,2025-04-10,2025-04,Nykaa grooming kit,821.36,Expense,Debit Card,Shopping,Nykaa
+TXN20250254,2025-04-10,2025-04,Rapido bike taxi,283.72,Expense,Debit Card,Travel,Rapido
+TXN20250255,2025-04-11,2025-04,Practo doctor consultation,747.68,Expense,UPI,Healthcare,Practo
+TXN20250256,2025-04-11,2025-04,IRCTC train ticket booking,787.22,Expense,Debit Card,Travel,IRCTC
+TXN20250257,2025-04-11,2025-04,IndianOil highway fuel,554.43,Expense,Debit Card,Travel,IndianOil
+TXN20250258,2025-04-12,2025-04,Blinkit daily essentials,395.66,Expense,Credit Card,Food,Blinkit
+TXN20250259,2025-04-12,2025-04,Haldiram's sweets and snacks,602.33,Expense,Credit Card,Food,Haldiram's
+TXN20250260,2025-04-12,2025-04,Swiggy Instamart groceries,505.85,Expense,UPI,Food,Swiggy
+TXN20250261,2025-04-12,2025-04,Metro smart card recharge,1260.81,Expense,Debit Card,Travel,Delhi Metro
+TXN20250262,2025-04-13,2025-04,Swiggy food order,206.79,Expense,UPI,Food,Swiggy
+TXN20250263,2025-04-14,2025-04,Haldiram's sweets and snacks,571.07,Expense,UPI,Food,Haldiram's
+TXN20250264,2025-04-14,2025-04,Diagnostic lab screening,895.42,Expense,Debit Card,Healthcare,Dr Lal PathLabs
+TXN20250265,2025-04-14,2025-04,Nykaa personal care order,895.1,Expense,Credit Card,Shopping,Nykaa
+TXN20250266,2025-04-15,2025-04,Swiggy Instamart groceries,87.52,Expense,UPI,Food,Swiggy
+TXN20250267,2025-04-15,2025-04,IMPS/REF/771230/PAYMENT,1537.27,Expense,Credit Card,Uncategorised,IMPS Transfer
+TXN20250268,2025-04-16,2025-04,PVR IMAX ticket,409.79,Expense,UPI,Entertainment,PVR Cinemas
+TXN20250269,2025-04-16,2025-04,Swiggy food order,104.49,Expense,UPI,Food,Swiggy
+TXN20250270,2025-04-16,2025-04,Nykaa grooming kit,1039.13,Expense,Credit Card,Shopping,Nykaa
+TXN20250271,2025-04-16,2025-04,Uber airport drop,689.19,Expense,UPI,Travel,Uber India
+TXN20250272,2025-04-17,2025-04,Prime Video rental,522.18,Expense,UPI,Entertainment,Amazon Prime
+TXN20250273,2025-04-17,2025-04,Tata 1mg medicine order,644.27,Expense,Debit Card,Healthcare,Tata 1mg
+TXN20250274,2025-04-17,2025-04,BlueDart courier parcel,773.42,Expense,UPI,Others,BlueDart
+TXN20250275,2025-04-17,2025-04,Ajio casual wear,1019.86,Expense,UPI,Shopping,Ajio
+TXN20250276,2025-04-18,2025-04,BigBasket fruits and vegetables,442.06,Expense,Credit Card,Food,BigBasket
+TXN20250277,2025-04-18,2025-04,Amazon India online order,662.52,Expense,Debit Card,Shopping,Amazon India
+TXN20250278,2025-04-19,2025-04,Monthly power bill payment,1273.88,Expense,Credit Card,Utilities,Tata Power
+TXN20250279,2025-04-21,2025-04,DMart household food items,129.5,Expense,UPI,Food,DMart
+TXN20250280,2025-04-21,2025-04,DMart monthly groceries,407.82,Expense,UPI,Food,DMart
+TXN20250281,2025-04-21,2025-04,Haldiram's family meal,419.25,Expense,Credit Card,Food,Haldiram's
+TXN20250282,2025-04-21,2025-04,Document courier charges,569.41,Expense,Cash,Others,BlueDart
+TXN20250283,2025-04-21,2025-04,QR PAY MERCHANT 3182,493.61,Expense,UPI,Uncategorised,QR Merchant
+TXN20250284,2025-04-22,2025-04,BookMyShow weekend show,536.35,Expense,UPI,Entertainment,BookMyShow
+TXN20250285,2025-04-22,2025-04,Tata Power electricity bill,544.08,Expense,UPI,Utilities,Tata Power
+TXN20250286,2025-04-23,2025-04,BigBasket fruits and vegetables,587.09,Expense,UPI,Food,BigBasket
+TXN20250287,2025-04-23,2025-04,Zomato snacks delivery,388.84,Expense,Debit Card,Food,Zomato
+TXN20250288,2025-04-23,2025-04,Ajio casual wear,889.41,Expense,UPI,Shopping,Ajio
+TXN20250289,2025-04-23,2025-04,IRCTC train ticket booking,815.15,Expense,Debit Card,Travel,IRCTC
+TXN20250290,2025-04-24,2025-04,Haldiram's family meal,128.67,Expense,UPI,Food,Haldiram's
+TXN20250291,2025-04-24,2025-04,POS PURCHASE LOCAL MART 4412,763.51,Expense,UPI,Uncategorised,Local Store
+TXN20250292,2025-04-25,2025-04,Chai Point evening order,529.73,Expense,Credit Card,Food,Chai Point
+TXN20250293,2025-04-25,2025-04,Zomato Gold dining,215.34,Expense,Credit Card,Food,Zomato
+TXN20250294,2025-04-25,2025-04,Parking charges,1074.63,Expense,UPI,Others,Society Maintenance
+TXN20250295,2025-04-25,2025-04,IndiGo domestic flight booking,569.4,Expense,Credit Card,Travel,IndiGo Airlines
+TXN20250296,2025-04-26,2025-04,Udemy Power BI bootcamp,431.35,Expense,UPI,Education,Udemy
+TXN20250297,2025-04-27,2025-04,Blinkit daily essentials,528.46,Expense,UPI,Food,Blinkit
+TXN20250298,2025-04-27,2025-04,POS PURCHASE LOCAL MART 4412,1646.49,Expense,UPI,Uncategorised,Local Store
+TXN20250299,2025-04-28,2025-04,BigBasket weekly groceries,156.01,Expense,Cash,Food,BigBasket
+TXN20250300,2025-04-28,2025-04,Blinkit quick groceries,319.43,Expense,Cash,Food,Blinkit
+TXN20250301,2025-04-28,2025-04,Ajio casual wear,398.77,Expense,Debit Card,Shopping,Ajio
+TXN20250302,2025-04-28,2025-04,Flipkart kitchenware,315.05,Expense,Credit Card,Shopping,Flipkart
+TXN20250303,2025-04-28,2025-04,Reliance Digital cables,1447.77,Expense,UPI,Shopping,Reliance Digital
+TXN20250304,2025-04-28,2025-04,IndianOil highway fuel,771.88,Expense,Credit Card,Travel,IndianOil
+TXN20250305,2025-04-29,2025-04,BigBasket weekly groceries,188.43,Expense,Credit Card,Food,BigBasket
+TXN20250306,2025-04-29,2025-04,Blinkit quick groceries,609.7,Expense,UPI,Food,Blinkit
+TXN20250307,2025-04-29,2025-04,Swiggy lunch delivery,206.26,Expense,UPI,Food,Swiggy
+TXN20250308,2025-04-29,2025-04,Flipkart fashion order,742.84,Expense,UPI,Shopping,Flipkart
+TXN20250309,2025-04-29,2025-04,QR PAY MERCHANT 3182,556.96,Expense,Debit Card,Uncategorised,QR Merchant
+TXN20250310,2025-04-30,2025-04,Month-end electricity and utility settlement,1734.82,Expense,UPI,Utilities,Tata Power
+TXN20250311,2025-05-01,2025-05,Monthly house rent transfer,18500.0,Expense,UPI,Rent,NoBroker Pay
+TXN20250312,2025-05-01,2025-05,Ajio casual wear,1173.02,Expense,Credit Card,Shopping,Ajio
+TXN20250313,2025-05-01,2025-05,Uber airport drop,734.66,Expense,UPI,Travel,Uber India
+TXN20250314,2025-05-02,2025-05,Home power bill UPI,1162.92,Expense,Credit Card,Utilities,BESCOM
+TXN20250315,2025-05-03,2025-05,BigBasket weekly groceries,110.72,Expense,Credit Card,Food,BigBasket
+TXN20250316,2025-05-03,2025-05,Amazon home essentials,1003.01,Expense,UPI,Shopping,Amazon India
+TXN20250317,2025-05-03,2025-05,POS PURCHASE LOCAL MART 4412,1971.97,Expense,UPI,Uncategorised,Local Store
+TXN20250318,2025-05-04,2025-05,Coursera monthly certificate,1630.02,Expense,UPI,Education,Coursera
+TXN20250319,2025-05-05,2025-05,Netflix streaming plan,1004.47,Expense,UPI,Entertainment,Netflix India
+TXN20250320,2025-05-05,2025-05,Chai Point tea and snacks,260.02,Expense,Debit Card,Food,Chai Point
+TXN20250321,2025-05-05,2025-05,DMart household food items,183.68,Expense,Cash,Food,DMart
+TXN20250322,2025-05-05,2025-05,Haldiram's sweets and snacks,546.69,Expense,Debit Card,Food,Haldiram's
+TXN20250323,2025-05-05,2025-05,Key maker and repairs,718.28,Expense,Cash,Others,Local Service
+TXN20250324,2025-05-06,2025-05,Netflix monthly subscription,1014.43,Expense,UPI,Entertainment,Netflix India
+TXN20250325,2025-05-07,2025-05,IMPS/REF/771230/PAYMENT,1598.79,Expense,UPI,Uncategorised,IMPS Transfer
+TXN20250326,2025-05-08,2025-05,No Description,352.46,Expense,UPI,Food,Haldiram's
+TXN20250327,2025-05-08,2025-05,IMPS/REF/771230/PAYMENT,2496.32,Expense,UPI,Uncategorised,IMPS Transfer
+TXN20250328,2025-05-10,2025-05,Crossword technical books,1252.05,Expense,UPI,Education,Crossword
+TXN20250329,2025-05-10,2025-05,Nykaa grooming kit,1437.07,Expense,UPI,Shopping,Nykaa
+TXN20250330,2025-05-10,2025-05,Reliance Digital cables,416.78,Expense,UPI,Shopping,Reliance Digital
+TXN20250331,2025-05-10,2025-05,IndiGo domestic flight booking,5528.57,Expense,UPI,Travel,IndiGo Airlines
+TXN20250332,2025-05-10,2025-05,Ola office cab,1040.98,Expense,UPI,Travel,Ola Cabs
+TXN20250333,2025-05-11,2025-05,Swiggy Instamart groceries,246.79,Expense,Cash,Food,Swiggy
+TXN20250334,2025-05-11,2025-05,Swiggy Instamart groceries,135.89,Expense,Credit Card,Food,Swiggy
+TXN20250335,2025-05-11,2025-05,IMPS/REF/771230/PAYMENT,2107.36,Expense,Cash,Uncategorised,IMPS Transfer
+TXN20250336,2025-05-12,2025-05,BookMyShow movie tickets,209.58,Expense,Credit Card,Entertainment,BookMyShow
+TXN20250337,2025-05-12,2025-05,Haldiram's family meal,428.85,Expense,UPI,Food,Haldiram's
+TXN20250338,2025-05-12,2025-05,Haldiram's family meal,469.44,Expense,UPI,Food,Haldiram's
+TXN20250339,2025-05-12,2025-05,IRCTC train ticket booking,950.99,Expense,UPI,Travel,IRCTC
+TXN20250340,2025-05-12,2025-05,Ola city ride,292.27,Expense,UPI,Travel,Ola Cabs
+TXN20250341,2025-05-13,2025-05,Blinkit daily essentials,602.56,Expense,Debit Card,Food,Blinkit
+TXN20250342,2025-05-13,2025-05,IMPS/REF/771230/PAYMENT,1541.66,Expense,UPI,Uncategorised,IMPS Transfer
+TXN20250343,2025-05-14,2025-05,Zomato snacks delivery,281.34,Expense,UPI,Food,Zomato
+TXN20250344,2025-05-14,2025-05,Flipkart mobile accessory,1576.94,Expense,Cash,Shopping,Flipkart
+TXN20250345,2025-05-15,2025-05,Blinkit quick groceries,270.05,Expense,UPI,Food,Blinkit
+TXN20250346,2025-05-15,2025-05,Haldiram's family meal,412.1,Expense,UPI,Food,Haldiram's
+TXN20250347,2025-05-16,2025-05,Reliance Digital gadget purchase,1559.5,Expense,UPI,Shopping,Reliance Digital
+TXN20250348,2025-05-16,2025-05,Rapido bike taxi,1089.68,Expense,Cash,Travel,Rapido
+TXN20250349,2025-05-16,2025-05,IMPS/REF/771230/PAYMENT,2010.66,Expense,UPI,Uncategorised,IMPS Transfer
+TXN20250350,2025-05-17,2025-05,Ajio casual wear,1404.16,Expense,Credit Card,Shopping,Unknown Merchant
+TXN20250351,2025-05-18,2025-05,Zomato Gold dining,462.77,Expense,UPI,Food,Unknown Merchant
+TXN20250352,2025-05-18,2025-05,BlueDart courier parcel,1131.68,Expense,UPI,Others,BlueDart
+TXN20250353,2025-05-18,2025-05,Uber airport drop,971.63,Expense,UPI,Travel,Uber India
+TXN20250354,2025-05-18,2025-05,QR PAY MERCHANT 3182,219.27,Expense,Credit Card,Uncategorised,QR Merchant
+TXN20250355,2025-05-19,2025-05,Refund - Zomato cancelled restaurant order,322.18,Refund,UPI,Food,Zomato
+TXN20250356,2025-05-20,2025-05,Chai Point tea and snacks,437.44,Expense,Credit Card,Food,Chai Point
+TXN20250357,2025-05-20,2025-05,Haldiram's sweets and snacks,615.13,Expense,UPI,Food,Haldiram's
+TXN20250358,2025-05-20,2025-05,Zomato dinner order,159.08,Expense,UPI,Food,Zomato
+TXN20250359,2025-05-20,2025-05,Amazon India online order,607.66,Expense,Debit Card,Shopping,Amazon India
+TXN20250360,2025-05-20,2025-05,IRCTC Tatkal reservation,1053.42,Expense,UPI,Travel,IRCTC
+TXN20250361,2025-05-20,2025-05,BESCOM electricity bill,1280.93,Expense,Credit Card,Utilities,BESCOM
+TXN20250362,2025-05-21,2025-05,BookMyShow movie tickets,626.04,Expense,UPI,Entertainment,BookMyShow
+TXN20250363,2025-05-21,2025-05,Chai Point tea and snacks,322.86,Expense,Credit Card,Food,Chai Point
+TXN20250364,2025-05-21,2025-05,DMart household food items,446.6,Expense,UPI,Food,DMart
+TXN20250365,2025-05-21,2025-05,Zomato Gold dining,120.69,Expense,Cash,Food,Zomato
+TXN20250366,2025-05-21,2025-05,IndiGo domestic flight booking,414.78,Expense,UPI,Travel,IndiGo Airlines
+TXN20250367,2025-05-21,2025-05,Uber auto ride,1097.49,Expense,UPI,Travel,Uber India
+TXN20250368,2025-05-21,2025-05,Uber cab commute,1037.76,Expense,Credit Card,Travel,Uber India
+TXN20250369,2025-05-22,2025-05,DMart household food items,568.15,Expense,UPI,Food,DMart
+TXN20250370,2025-05-22,2025-05,Haldiram's sweets and snacks,115.59,Expense,UPI,Food,Haldiram's
+TXN20250371,2025-05-22,2025-05,IndianOil petrol refill,736.39,Expense,UPI,Travel,IndianOil
+TXN20250372,2025-05-22,2025-05,Airtel prepaid recharge,789.83,Expense,Credit Card,Utilities,Airtel
+TXN20250373,2025-05-23,2025-05,Decathlon fitness apparel,1294.11,Expense,UPI,Shopping,Decathlon India
+TXN20250374,2025-05-24,2025-05,Metro daily travel,113.98,Expense,UPI,Travel,Delhi Metro
+TXN20250375,2025-05-24,2025-05,Rapido short commute,214.35,Expense,Credit Card,Travel,Rapido
+TXN20250376,2025-05-25,2025-05,INOX movie booking,1003.89,Expense,UPI,Entertainment,INOX Movies
+TXN20250377,2025-05-25,2025-05,Spotify music plan,972.1,Expense,UPI,Entertainment,Spotify India
+TXN20250378,2025-05-25,2025-05,Haldiram's family meal,603.58,Expense,Debit Card,Food,Haldiram's
+TXN20250379,2025-05-25,2025-05,Swiggy Instamart groceries,535.99,Expense,UPI,Food,Swiggy
+TXN20250380,2025-05-26,2025-05,Metro daily travel,5276.21,Expense,UPI,Travel,Delhi Metro
+TXN20250381,2025-05-26,2025-05,JioFiber broadband monthly plan,491.9,Expense,Debit Card,Utilities,Jio Fiber
+TXN20250382,2025-05-27,2025-05,BigBasket fruits and vegetables,519.12,Expense,Debit Card,Food,BigBasket
+TXN20250383,2025-05-27,2025-05,Zomato Gold dining,283.43,Expense,UPI,Food,Zomato
+TXN20250384,2025-05-27,2025-05,Myntra clothing purchase,292.28,Expense,Cash,Shopping,Myntra
+TXN20250385,2025-05-28,2025-05,Decathlon fitness apparel,1081.81,Expense,UPI,Shopping,Decathlon India
+TXN20250386,2025-05-30,2025-05,Practo doctor consultation,1445.27,Expense,UPI,Healthcare,Practo
+TXN20250387,2025-05-30,2025-05,Ajio apparel shopping,1496.57,Expense,UPI,Shopping,Ajio
+TXN20250388,2025-05-31,2025-05,BigBasket fruits and vegetables,216.08,Expense,Credit Card,Food,BigBasket
+TXN20250389,2025-05-31,2025-05,Haldiram's sweets and snacks,206.36,Expense,UPI,Food,Haldiram's
+TXN20250390,2025-05-31,2025-05,1mg health checkup,1446.44,Expense,Credit Card,Healthcare,Tata 1mg
+TXN20250391,2025-05-31,2025-05,Month-end electricity and utility settlement,2504.71,Expense,UPI,Utilities,Tata Power
+TXN20250392,2025-06-01,2025-06,INOX movie booking,733.11,Expense,Debit Card,Entertainment,INOX Movies
+TXN20250393,2025-06-01,2025-06,Monthly house rent transfer,18500.0,Expense,Debit Card,Rent,NoBroker Pay
+TXN20250394,2025-06-01,2025-06,Home Wi-Fi renewal,434.84,Expense,Credit Card,Utilities,ACT Fibernet
+TXN20250395,2025-06-02,2025-06,BigBasket weekly groceries,196.18,Expense,UPI,Food,BigBasket
+TXN20250396,2025-06-02,2025-06,Blinkit quick groceries,525.63,Expense,UPI,Food,Blinkit
+TXN20250397,2025-06-02,2025-06,Reliance Digital cables,471.66,Expense,Debit Card,Shopping,Reliance Digital
+TXN20250398,2025-06-02,2025-06,Reliance Digital cables,1559.23,Expense,Credit Card,Shopping,Reliance Digital
+TXN20250399,2025-06-02,2025-06,Uber airport drop,978.7,Expense,UPI,Travel,Uber India
+TXN20250400,2025-06-03,2025-06,BigBasket fruits and vegetables,495.35,Expense,Credit Card,Food,BigBasket
+TXN20250401,2025-06-03,2025-06,Ola city ride,112.16,Expense,Cash,Travel,Ola Cabs
+TXN20250402,2025-06-03,2025-06,Monthly power bill payment,1171.61,Expense,Credit Card,Utilities,Tata Power
+TXN20250403,2025-06-05,2025-06,Ola city ride,1216.95,Expense,Debit Card,Travel,Ola Cabs
+TXN20250404,2025-06-06,2025-06,Spotify music plan,322.72,Expense,UPI,Entertainment,Spotify India
+TXN20250405,2025-06-06,2025-06,BigBasket fruits and vegetables,324.91,Expense,Debit Card,Food,BigBasket
+TXN20250406,2025-06-06,2025-06,Decathlon sports gear,1332.1,Expense,Debit Card,Shopping,Decathlon India
+TXN20250407,2025-06-06,2025-06,Reliance Digital gadget purchase,741.95,Expense,Debit Card,Shopping,Reliance Digital
+TXN20250408,2025-06-06,2025-06,QR PAY MERCHANT 3182,626.33,Expense,UPI,Uncategorised,QR Merchant
+TXN20250409,2025-06-07,2025-06,DMart household food items,584.23,Expense,Debit Card,Food,DMart
+TXN20250410,2025-06-07,2025-06,Rapido short commute,873.41,Expense,Credit Card,Travel,Rapido
+TXN20250411,2025-06-08,2025-06,India Post speed post,454.79,Expense,UPI,Others,India Post
+TXN20250412,2025-06-08,2025-06,IndiGo web check-in baggage,816.49,Expense,UPI,Travel,IndiGo Airlines
+TXN20250413,2025-06-09,2025-06,Udemy Power BI bootcamp,993.92,Expense,UPI,Education,Udemy
+TXN20250414,2025-06-10,2025-06,Chai Point tea and snacks,348.94,Expense,Debit Card,Food,Chai Point
+TXN20250415,2025-06-10,2025-06,DMart monthly groceries,528.95,Expense,UPI,Food,DMart
+TXN20250416,2025-06-10,2025-06,Key maker and repairs,1003.57,Expense,Debit Card,Others,Local Service
+TXN20250417,2025-06-10,2025-06,Rapido short commute,338.84,Expense,Cash,Travel,Rapido
+TXN20250418,2025-06-10,2025-06,Home power bill UPI,1177.88,Expense,Credit Card,Utilities,BESCOM
+TXN20250419,2025-06-11,2025-06,Reliance Digital gadget purchase,317.96,Expense,UPI,Shopping,Reliance Digital
+TXN20250420,2025-06-12,2025-06,Swiggy Instamart groceries,107.63,Expense,Debit Card,Food,Swiggy
+TXN20250421,2025-06-12,2025-06,Zomato snacks delivery,472.85,Expense,Credit Card,Food,Zomato
+TXN20250422,2025-06-12,2025-06,Zomato dinner order,254.24,Expense,Debit Card,Food,Zomato
+TXN20250423,2025-06-12,2025-06,IMPS/REF/771230/PAYMENT,791.27,Expense,Cash,Uncategorised,IMPS Transfer
+TXN20250424,2025-06-12,2025-06,MISC CARD SWIPE TXN 9012,799.07,Expense,Credit Card,Uncategorised,Misc Vendor
+TXN20250425,2025-06-12,2025-06,UPI/P2P/TRANSFER/REF88412,749.25,Expense,Debit Card,Uncategorised,Unknown Merchant
+TXN20250426,2025-06-13,2025-06,Zomato dinner order,132.28,Expense,UPI,Food,Zomato
+TXN20250427,2025-06-14,2025-06,BigBasket fruits and vegetables,369.81,Expense,Credit Card,Food,BigBasket
+TXN20250428,2025-06-14,2025-06,Haldiram's sweets and snacks,431.61,Expense,Credit Card,Food,Haldiram's
+TXN20250429,2025-06-14,2025-06,Amazon home essentials,746.86,Expense,UPI,Shopping,Amazon India
+TXN20250430,2025-06-14,2025-06,Reliance Digital gadget purchase,536.18,Expense,UPI,Shopping,Reliance Digital
+TXN20250431,2025-06-14,2025-06,IndiGo domestic flight booking,851.05,Expense,UPI,Travel,IndiGo Airlines
+TXN20250432,2025-06-15,2025-06,Amazon Prime subscription,985.54,Expense,UPI,Entertainment,Amazon Prime
+TXN20250433,2025-06-15,2025-06,Swiggy Instamart groceries,210.54,Expense,UPI,Food,Swiggy
+TXN20250434,2025-06-16,2025-06,PVR movie and popcorn,1047.45,Expense,UPI,Entertainment,PVR Cinemas
+TXN20250435,2025-06-16,2025-06,DMart monthly groceries,349.06,Expense,UPI,Food,DMart
+TXN20250436,2025-06-16,2025-06,IndianOil highway fuel,934.08,Expense,Debit Card,Travel,IndianOil
+TXN20250437,2025-06-17,2025-06,INOX movie booking,950.22,Expense,UPI,Entertainment,INOX Movies
+TXN20250438,2025-06-17,2025-06,Blinkit daily essentials,487.68,Expense,UPI,Food,Blinkit
+TXN20250439,2025-06-17,2025-06,Blinkit daily essentials,92.52,Expense,Cash,Food,Blinkit
+TXN20250440,2025-06-17,2025-06,Haldiram's family meal,494.6,Expense,UPI,Food,Haldiram's
+TXN20250441,2025-06-17,2025-06,Ajio casual wear,1140.59,Expense,UPI,Shopping,Ajio
+TXN20250442,2025-06-18,2025-06,Blinkit daily essentials,150.61,Expense,UPI,Food,Blinkit
+TXN20250443,2025-06-18,2025-06,Chai Point evening order,147.59,Expense,UPI,Food,Chai Point
+TXN20250444,2025-06-18,2025-06,Chai Point evening order,149.3,Expense,Credit Card,Food,Chai Point
+TXN20250445,2025-06-18,2025-06,Refund - Myntra size exchange return,1487.86,Refund,Debit Card,Shopping,Myntra
+TXN20250446,2025-06-18,2025-06,IndiGo web check-in baggage,416.86,Expense,Debit Card,Travel,IndiGo Airlines
+TXN20250447,2025-06-18,2025-06,QR PAY MERCHANT 3182,2125.04,Expense,Debit Card,Uncategorised,QR Merchant
+TXN20250448,2025-06-19,2025-06,PVR IMAX ticket,938.95,Expense,UPI,Entertainment,PVR Cinemas
+TXN20250449,2025-06-19,2025-06,Swiggy lunch delivery,426.13,Expense,Debit Card,Food,Swiggy
+TXN20250450,2025-06-20,2025-06,BigBasket fruits and vegetables,341.5,Expense,UPI,Food,BigBasket
+TXN20250451,2025-06-20,2025-06,Chai Point evening order,525.67,Expense,Debit Card,Food,Chai Point
+TXN20250452,2025-06-20,2025-06,Zomato dinner order,435.72,Expense,Debit Card,Food,Zomato
+TXN20250453,2025-06-21,2025-06,Chai Point evening order,536.8,Expense,UPI,Food,Chai Point
+TXN20250454,2025-06-21,2025-06,Nykaa personal care order,1145.36,Expense,UPI,Shopping,Nykaa
+TXN20250455,2025-06-22,2025-06,Blinkit daily essentials,402.66,Expense,Credit Card,Food,Blinkit
+TXN20250456,2025-06-22,2025-06,Haldiram's sweets and snacks,340.79,Expense,Credit Card,Food,Haldiram's
+TXN20250457,2025-06-22,2025-06,Zomato snacks delivery,426.86,Expense,UPI,Food,Zomato
+TXN20250458,2025-06-22,2025-06,Practo clinic booking,819.86,Expense,UPI,Healthcare,Practo
+TXN20250459,2025-06-22,2025-06,Urban Company home cleaning,715.71,Expense,UPI,Others,Urban Company
+TXN20250460,2025-06-22,2025-06,Nykaa personal care order,1028.02,Expense,Debit Card,Shopping,Nykaa
+TXN20250461,2025-06-23,2025-06,Reliance Digital cables,1445.13,Expense,Debit Card,Shopping,Reliance Digital
+TXN20250462,2025-06-24,2025-06,Swiggy food order,247.02,Expense,Cash,Food,Swiggy
+TXN20250463,2025-06-25,2025-06,Chai Point evening order,119.71,Expense,UPI,Food,Chai Point
+TXN20250464,2025-06-26,2025-06,Swiggy food order,606.54,Expense,UPI,Food,Swiggy
+TXN20250465,2025-06-26,2025-06,Metro daily travel,1074.79,Expense,Cash,Travel,Delhi Metro
+TXN20250466,2025-06-26,2025-06,Rapido short commute,492.52,Expense,Cash,Travel,Rapido
+TXN20250467,2025-06-27,2025-06,Reliance Digital cables,1313.11,Expense,UPI,Shopping,Reliance Digital
+TXN20250468,2025-06-28,2025-06,Zomato snacks delivery,545.2,Expense,UPI,Food,Zomato
+TXN20250469,2025-06-28,2025-06,IRCTC Tatkal reservation,737.38,Expense,Debit Card,Travel,IRCTC
+TXN20250470,2025-06-29,2025-06,PVR movie and popcorn,971.82,Expense,UPI,Entertainment,PVR Cinemas
+TXN20250471,2025-06-29,2025-06,PharmEasy prescription refill,378.14,Expense,Credit Card,Healthcare,PharmEasy
+TXN20250472,2025-06-30,2025-06,Apollo Pharmacy medicines,1426.19,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250473,2025-06-30,2025-06,IRCTC Tatkal reservation,449.05,Expense,UPI,Travel,Unknown Merchant
+TXN20250474,2025-06-30,2025-06,Month-end electricity and utility settlement,2415.05,Expense,UPI,Utilities,Tata Power
+TXN20250475,2025-07-01,2025-07,PharmEasy prescription refill,383.16,Expense,Credit Card,Healthcare,PharmEasy
+TXN20250476,2025-07-01,2025-07,Monthly house rent transfer,18500.0,Expense,UPI,Rent,NoBroker Pay
+TXN20250477,2025-07-02,2025-07,BigBasket weekly groceries,357.15,Expense,UPI,Food,BigBasket
+TXN20250478,2025-07-02,2025-07,BigBasket weekly groceries,565.4,Expense,UPI,Food,BigBasket
+TXN20250479,2025-07-02,2025-07,Swiggy Instamart groceries,402.8,Expense,Debit Card,Food,Swiggy
+TXN20250480,2025-07-02,2025-07,Amazon home essentials,815.75,Expense,Debit Card,Shopping,Amazon India
+TXN20250481,2025-07-03,2025-07,IRCTC train ticket booking,709.69,Expense,Credit Card,Travel,IRCTC
+TXN20250482,2025-07-03,2025-07,IMPS/REF/771230/PAYMENT,654.43,Expense,UPI,Uncategorised,IMPS Transfer
+TXN20250483,2025-07-04,2025-07,Spotify music plan,658.84,Expense,Credit Card,Entertainment,Spotify India
+TXN20250484,2025-07-04,2025-07,Airtel prepaid recharge,1388.13,Expense,Credit Card,Utilities,Airtel
+TXN20250485,2025-07-05,2025-07,Chai Point tea and snacks,198.33,Expense,UPI,Food,Chai Point
+TXN20250486,2025-07-05,2025-07,Registered parcel fee,580.69,Expense,UPI,Others,India Post
+TXN20250487,2025-07-05,2025-07,Refund - Flipkart order cancellation,909.04,Refund,UPI,Shopping,Flipkart
+TXN20250488,2025-07-05,2025-07,Refund - Uber fare adjustment credit,109.31,Refund,UPI,Travel,Uber India
+TXN20250489,2025-07-06,2025-07,Coursera data analytics track,1256.76,Expense,UPI,Education,Coursera
+TXN20250490,2025-07-06,2025-07,DMart monthly groceries,432.91,Expense,UPI,Food,DMart
+TXN20250491,2025-07-07,2025-07,Decathlon fitness apparel,388.7,Expense,Debit Card,Shopping,Decathlon India
+TXN20250492,2025-07-07,2025-07,IndiGo domestic flight booking,144.28,Expense,UPI,Travel,IndiGo Airlines
+TXN20250493,2025-07-08,2025-07,Chai Point evening order,365.57,Expense,Debit Card,Food,Chai Point
+TXN20250494,2025-07-08,2025-07,Haldiram's sweets and snacks,367.24,Expense,Credit Card,Food,Haldiram's
+TXN20250495,2025-07-08,2025-07,Zomato dinner order,155.67,Expense,Cash,Food,Zomato
+TXN20250496,2025-07-08,2025-07,Ajio casual wear,1085.93,Expense,UPI,Shopping,Ajio
+TXN20250497,2025-07-08,2025-07,Amazon electronics accessory,1749.36,Expense,UPI,Shopping,Amazon India
+TXN20250498,2025-07-08,2025-07,IRCTC Tatkal reservation,426.04,Expense,UPI,Travel,IRCTC
+TXN20250499,2025-07-08,2025-07,Rapido short commute,573.27,Expense,Debit Card,Travel,Rapido
+TXN20250500,2025-07-08,2025-07,Home power bill UPI,1062.32,Expense,Cash,Utilities,BESCOM
+TXN20250501,2025-07-09,2025-07,Refund - Tata 1mg out-of-stock medicine,357.99,Refund,UPI,Healthcare,Tata 1mg
+TXN20250502,2025-07-09,2025-07,Airtel postpaid mobile bill,624.55,Expense,Debit Card,Utilities,Airtel
+TXN20250503,2025-07-10,2025-07,Chai Point evening order,456.01,Expense,UPI,Food,Chai Point
+TXN20250504,2025-07-10,2025-07,Swiggy food order,612.51,Expense,UPI,Food,Swiggy
+TXN20250505,2025-07-10,2025-07,No Description,960.28,Expense,Credit Card,Shopping,Flipkart
+TXN20250506,2025-07-10,2025-07,Airtel postpaid mobile bill,1014.24,Expense,UPI,Utilities,Airtel
+TXN20250507,2025-07-11,2025-07,Chai Point tea and snacks,389.26,Expense,UPI,Food,Chai Point
+TXN20250508,2025-07-11,2025-07,Nykaa personal care order,844.95,Expense,UPI,Shopping,Nykaa
+TXN20250509,2025-07-11,2025-07,Nykaa personal care order,969.09,Expense,Credit Card,Shopping,Nykaa
+TXN20250510,2025-07-12,2025-07,Refund - BookMyShow event cancelled,750.69,Refund,Debit Card,Entertainment,BookMyShow
+TXN20250511,2025-07-12,2025-07,DMart monthly groceries,363.77,Expense,UPI,Food,DMart
+TXN20250512,2025-07-12,2025-07,Decathlon fitness apparel,820.99,Expense,UPI,Shopping,Decathlon India
+TXN20250513,2025-07-12,2025-07,Refund - IRCTC train ticket cancellation,542.01,Refund,Credit Card,Travel,IRCTC
+TXN20250514,2025-07-12,2025-07,QR PAY MERCHANT 3182,1113.63,Expense,Debit Card,Uncategorised,QR Merchant
+TXN20250515,2025-07-13,2025-07,Tata 1mg medicine order,1127.93,Expense,Debit Card,Healthcare,Tata 1mg
+TXN20250516,2025-07-14,2025-07,Home power bill UPI,320.25,Expense,UPI,Utilities,BESCOM
+TXN20250517,2025-07-15,2025-07,DMart monthly groceries,488.34,Expense,Cash,Food,DMart
+TXN20250518,2025-07-15,2025-07,Haldiram's sweets and snacks,282.21,Expense,Credit Card,Food,Haldiram's
+TXN20250519,2025-07-15,2025-07,Practo clinic booking,188.51,Expense,UPI,Healthcare,Practo
+TXN20250520,2025-07-15,2025-07,Myntra clothing purchase,745.39,Expense,UPI,Shopping,Myntra
+TXN20250521,2025-07-15,2025-07,Myntra footwear order,789.47,Expense,Credit Card,Shopping,Myntra
+TXN20250522,2025-07-16,2025-07,BookMyShow movie tickets,514.16,Expense,UPI,Entertainment,BookMyShow
+TXN20250523,2025-07-16,2025-07,BigBasket fruits and vegetables,304.56,Expense,UPI,Food,BigBasket
+TXN20250524,2025-07-16,2025-07,Chai Point tea and snacks,418.04,Expense,UPI,Food,Chai Point
+TXN20250525,2025-07-18,2025-07,Chai Point tea and snacks,303.32,Expense,UPI,Food,Chai Point
+TXN20250526,2025-07-18,2025-07,Swiggy food order,308.8,Expense,Debit Card,Food,Swiggy
+TXN20250527,2025-07-18,2025-07,Zomato Gold dining,103.89,Expense,UPI,Food,Zomato
+TXN20250528,2025-07-18,2025-07,Decathlon sports gear,1458.66,Expense,Credit Card,Shopping,Decathlon India
+TXN20250529,2025-07-19,2025-07,BigBasket fruits and vegetables,520.88,Expense,Credit Card,Food,BigBasket
+TXN20250530,2025-07-19,2025-07,DMart household food items,142.77,Expense,UPI,Food,DMart
+TXN20250531,2025-07-19,2025-07,Refund - Tata 1mg out-of-stock medicine,486.92,Refund,UPI,Healthcare,Tata 1mg
+TXN20250532,2025-07-19,2025-07,IndiGo domestic flight booking,80.11,Expense,Debit Card,Travel,IndiGo Airlines
+TXN20250533,2025-07-19,2025-07,ATM CASH WDL CHG 0412,708.18,Expense,UPI,Uncategorised,ATM Cash
+TXN20250534,2025-07-20,2025-07,DMart monthly groceries,209.96,Expense,UPI,Food,DMart
+TXN20250535,2025-07-20,2025-07,DMart monthly groceries,491.4,Expense,Debit Card,Food,DMart
+TXN20250536,2025-07-20,2025-07,Haldiram's family meal,97.4,Expense,Debit Card,Food,Haldiram's
+TXN20250537,2025-07-21,2025-07,Refund - Amazon India returned item,853.28,Refund,Credit Card,Shopping,Amazon India
+TXN20250538,2025-07-22,2025-07,Blinkit quick groceries,242.95,Expense,UPI,Food,Blinkit
+TXN20250539,2025-07-22,2025-07,DMart household food items,282.85,Expense,Debit Card,Food,DMart
+TXN20250540,2025-07-22,2025-07,Metro smart card recharge,679.13,Expense,Debit Card,Travel,Delhi Metro
+TXN20250541,2025-07-22,2025-07,IRCTC Tatkal reservation,522.77,Expense,Debit Card,Travel,IRCTC
+TXN20250542,2025-07-23,2025-07,Coursera monthly certificate,526.24,Expense,UPI,Education,Coursera
+TXN20250543,2025-07-23,2025-07,Amazon Prime subscription,356.02,Expense,Credit Card,Entertainment,Amazon Prime
+TXN20250544,2025-07-24,2025-07,BigBasket weekly groceries,495.24,Expense,Credit Card,Food,BigBasket
+TXN20250545,2025-07-24,2025-07,Decathlon sports gear,532.24,Expense,Credit Card,Shopping,Decathlon India
+TXN20250546,2025-07-24,2025-07,Myntra clothing purchase,567.71,Expense,UPI,Shopping,Myntra
+TXN20250547,2025-07-24,2025-07,Rapido short commute,1006.57,Expense,UPI,Travel,Rapido
+TXN20250548,2025-07-25,2025-07,INOX weekend cinema,738.02,Expense,Credit Card,Entertainment,INOX Movies
+TXN20250549,2025-07-26,2025-07,Online workshop fee,531.91,Expense,Debit Card,Education,Unacademy
+TXN20250550,2025-07-26,2025-07,Swiggy Instamart groceries,588.46,Expense,Debit Card,Food,Swiggy
+TXN20250551,2025-07-26,2025-07,Practo clinic booking,649.0,Expense,Credit Card,Healthcare,Practo
+TXN20250552,2025-07-27,2025-07,Apollo wellness purchase,361.19,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250553,2025-07-27,2025-07,Apollo wellness purchase,219.81,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250554,2025-07-27,2025-07,IndianOil petrol refill,1007.78,Expense,UPI,Travel,IndianOil
+TXN20250555,2025-07-28,2025-07,BookMyShow movie tickets,782.26,Expense,UPI,Entertainment,BookMyShow
+TXN20250556,2025-07-29,2025-07,BigBasket fruits and vegetables,163.77,Expense,UPI,Food,BigBasket
+TXN20250557,2025-07-29,2025-07,Swiggy lunch delivery,140.59,Expense,Credit Card,Food,Swiggy
+TXN20250558,2025-07-30,2025-07,Practo clinic booking,210.53,Expense,UPI,Healthcare,Practo
+TXN20250559,2025-07-30,2025-07,Amazon electronics accessory,954.24,Expense,Credit Card,Shopping,Amazon India
+TXN20250560,2025-07-30,2025-07,Ola office cab,953.19,Expense,UPI,Travel,Ola Cabs
+TXN20250561,2025-07-31,2025-07,Parking charges,581.7,Expense,UPI,Others,Society Maintenance
+TXN20250562,2025-07-31,2025-07,Month-end electricity and utility settlement,2738.27,Expense,UPI,Utilities,Tata Power
+TXN20250563,2025-07-31,2025-07,Monthly power bill payment,1372.96,Expense,UPI,Utilities,Tata Power
+TXN20250564,2025-08-01,2025-08,PharmEasy lab test,1385.33,Expense,UPI,Healthcare,PharmEasy
+TXN20250565,2025-08-01,2025-08,Monthly house rent transfer,18500.0,Expense,Debit Card,Rent,NoBroker Pay
+TXN20250566,2025-08-01,2025-08,IndianOil highway fuel,665.99,Expense,UPI,Travel,IndianOil
+TXN20250567,2025-08-01,2025-08,ATM CASH WDL CHG 0412,1742.21,Expense,UPI,Uncategorised,ATM Cash
+TXN20250568,2025-08-03,2025-08,Haldiram's family meal,466.23,Expense,Credit Card,Food,Haldiram's
+TXN20250569,2025-08-04,2025-08,Haldiram's family meal,266.28,Expense,UPI,Food,Haldiram's
+TXN20250570,2025-08-04,2025-08,POS PURCHASE LOCAL MART 4412,1250.18,Expense,Debit Card,Uncategorised,Local Store
+TXN20250571,2025-08-04,2025-08,UPI/P2P/TRANSFER/REF88412,1056.68,Expense,UPI,Uncategorised,Unknown Merchant
+TXN20250572,2025-08-05,2025-08,IndiGo domestic flight booking,748.09,Expense,UPI,Travel,IndiGo Airlines
+TXN20250573,2025-08-05,2025-08,Rapido bike taxi,693.42,Expense,UPI,Travel,Rapido
+TXN20250574,2025-08-06,2025-08,BookMyShow weekend show,628.58,Expense,Debit Card,Entertainment,BookMyShow
+TXN20250575,2025-08-06,2025-08,Refund - BookMyShow event cancelled,436.46,Refund,Debit Card,Entertainment,BookMyShow
+TXN20250576,2025-08-06,2025-08,Ajio apparel shopping,1446.63,Expense,Debit Card,Shopping,Ajio
+TXN20250577,2025-08-06,2025-08,Amazon electronics accessory,402.63,Expense,Credit Card,Shopping,Amazon India
+TXN20250578,2025-08-06,2025-08,Ola city ride,206.15,Expense,UPI,Travel,Ola Cabs
+TXN20250579,2025-08-06,2025-08,Uber cab commute,496.46,Expense,UPI,Travel,Uber India
+TXN20250580,2025-08-07,2025-08,Online workshop fee,736.85,Expense,UPI,Education,Unacademy
+TXN20250581,2025-08-07,2025-08,Refund - BookMyShow event cancelled,752.17,Refund,Debit Card,Entertainment,BookMyShow
+TXN20250582,2025-08-08,2025-08,BigBasket weekly groceries,471.42,Expense,Debit Card,Food,BigBasket
+TXN20250583,2025-08-08,2025-08,Tata 1mg medicine order,340.12,Expense,UPI,Healthcare,Tata 1mg
+TXN20250584,2025-08-08,2025-08,BESCOM electricity bill,1293.32,Expense,Debit Card,Utilities,BESCOM
+TXN20250585,2025-08-09,2025-08,Chai Point tea and snacks,450.07,Expense,UPI,Food,Chai Point
+TXN20250586,2025-08-09,2025-08,Haldiram's sweets and snacks,155.16,Expense,UPI,Food,Haldiram's
+TXN20250587,2025-08-12,2025-08,Blinkit daily essentials,241.87,Expense,Credit Card,Food,Blinkit
+TXN20250588,2025-08-12,2025-08,UPI/P2P/TRANSFER/REF88412,1330.85,Expense,Debit Card,Uncategorised,Unknown Merchant
+TXN20250589,2025-08-13,2025-08,Rapido bike taxi,660.92,Expense,UPI,Travel,Rapido
+TXN20250590,2025-08-14,2025-08,Blinkit daily essentials,346.29,Expense,UPI,Food,Blinkit
+TXN20250591,2025-08-14,2025-08,Blinkit quick groceries,522.24,Expense,Credit Card,Food,Blinkit
+TXN20250592,2025-08-14,2025-08,Chai Point evening order,546.41,Expense,UPI,Food,Chai Point
+TXN20250593,2025-08-14,2025-08,Zomato snacks delivery,322.38,Expense,Debit Card,Food,Zomato
+TXN20250594,2025-08-15,2025-08,Urban Company home cleaning,247.46,Expense,Credit Card,Others,Urban Company
+TXN20250595,2025-08-15,2025-08,Urban Company home cleaning,1309.67,Expense,UPI,Others,Urban Company
+TXN20250596,2025-08-17,2025-08,BigBasket weekly groceries,85.7,Expense,UPI,Food,BigBasket
+TXN20250597,2025-08-17,2025-08,Decathlon sports gear,1644.88,Expense,Credit Card,Shopping,Decathlon India
+TXN20250598,2025-08-17,2025-08,Myntra footwear order,764.6,Expense,Credit Card,Shopping,Myntra
+TXN20250599,2025-08-18,2025-08,IRCTC Tatkal reservation,584.57,Expense,UPI,Travel,IRCTC
+TXN20250600,2025-08-18,2025-08,IndianOil petrol refill,422.19,Expense,UPI,Travel,IndianOil
+TXN20250601,2025-08-18,2025-08,Indane LPG cylinder refill,1072.74,Expense,UPI,Utilities,Indane Gas
+TXN20250602,2025-08-19,2025-08,BigBasket fruits and vegetables,141.5,Expense,Debit Card,Food,BigBasket
+TXN20250603,2025-08-19,2025-08,Registered parcel fee,1180.28,Expense,UPI,Others,India Post
+TXN20250604,2025-08-19,2025-08,IRCTC Tatkal reservation,800.24,Expense,Debit Card,Travel,IRCTC
+TXN20250605,2025-08-20,2025-08,Blinkit quick groceries,469.29,Expense,UPI,Food,Blinkit
+TXN20250606,2025-08-20,2025-08,Swiggy food order,128.39,Expense,Debit Card,Food,Swiggy
+TXN20250607,2025-08-20,2025-08,MISC CARD SWIPE TXN 9012,2242.72,Expense,UPI,Uncategorised,Misc Vendor
+TXN20250608,2025-08-21,2025-08,Blinkit quick groceries,429.38,Expense,UPI,Food,Blinkit
+TXN20250609,2025-08-21,2025-08,Practo clinic booking,334.82,Expense,Debit Card,Healthcare,Practo
+TXN20250610,2025-08-22,2025-08,Haldiram's family meal,139.06,Expense,UPI,Food,Haldiram's
+TXN20250611,2025-08-22,2025-08,Amazon India online order,1523.77,Expense,Debit Card,Shopping,Amazon India
+TXN20250612,2025-08-22,2025-08,Myntra footwear order,545.61,Expense,UPI,Shopping,Myntra
+TXN20250613,2025-08-22,2025-08,IndianOil highway fuel,1199.17,Expense,Debit Card,Travel,IndianOil
+TXN20250614,2025-08-22,2025-08,QR PAY MERCHANT 3182,1567.07,Expense,UPI,Uncategorised,QR Merchant
+TXN20250615,2025-08-23,2025-08,Haldiram's family meal,242.24,Expense,Debit Card,Food,Haldiram's
+TXN20250616,2025-08-23,2025-08,Ajio casual wear,964.24,Expense,UPI,Shopping,Ajio
+TXN20250617,2025-08-23,2025-08,Ajio casual wear,350.76,Expense,UPI,Shopping,Ajio
+TXN20250618,2025-08-23,2025-08,Flipkart mobile accessory,1138.3,Expense,UPI,Shopping,Flipkart
+TXN20250619,2025-08-23,2025-08,IRCTC Tatkal reservation,567.33,Expense,UPI,Travel,IRCTC
+TXN20250620,2025-08-25,2025-08,Haldiram's family meal,320.72,Expense,UPI,Food,Haldiram's
+TXN20250621,2025-08-25,2025-08,Document courier charges,1129.03,Expense,Credit Card,Others,BlueDart
+TXN20250622,2025-08-25,2025-08,Rapido bike taxi,1028.12,Expense,Debit Card,Travel,Rapido
+TXN20250623,2025-08-26,2025-08,Chai Point tea and snacks,255.98,Expense,UPI,Food,Chai Point
+TXN20250624,2025-08-26,2025-08,Haldiram's sweets and snacks,602.08,Expense,UPI,Food,Haldiram's
+TXN20250625,2025-08-26,2025-08,Haldiram's sweets and snacks,589.21,Expense,UPI,Food,Haldiram's
+TXN20250626,2025-08-26,2025-08,Flipkart fashion order,667.52,Expense,Debit Card,Shopping,Flipkart
+TXN20250627,2025-08-26,2025-08,Airtel prepaid recharge,1468.01,Expense,UPI,Utilities,Airtel
+TXN20250628,2025-08-27,2025-08,Blinkit daily essentials,577.1,Expense,UPI,Food,Blinkit
+TXN20250629,2025-08-27,2025-08,Tata Power electricity bill,906.59,Expense,UPI,Utilities,Tata Power
+TXN20250630,2025-08-28,2025-08,Netflix streaming plan,409.69,Expense,UPI,Entertainment,Netflix India
+TXN20250631,2025-08-28,2025-08,BigBasket fruits and vegetables,534.47,Expense,UPI,Food,BigBasket
+TXN20250632,2025-08-28,2025-08,Blinkit daily essentials,260.76,Expense,Credit Card,Food,Blinkit
+TXN20250633,2025-08-28,2025-08,Apollo wellness purchase,975.29,Expense,Debit Card,Healthcare,Apollo Pharmacy
+TXN20250634,2025-08-28,2025-08,Apollo wellness purchase,1277.16,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250635,2025-08-28,2025-08,Ola city ride,1104.06,Expense,Debit Card,Travel,Ola Cabs
+TXN20250636,2025-08-29,2025-08,Practo clinic booking,737.59,Expense,Debit Card,Healthcare,Practo
+TXN20250637,2025-08-29,2025-08,Nykaa grooming kit,843.37,Expense,Credit Card,Shopping,Nykaa
+TXN20250638,2025-08-30,2025-08,BigBasket fruits and vegetables,394.41,Expense,UPI,Food,BigBasket
+TXN20250639,2025-08-30,2025-08,Apollo Pharmacy medicines,1401.6,Expense,Credit Card,Healthcare,Apollo Pharmacy
+TXN20250640,2025-08-30,2025-08,Apollo wellness purchase,820.3,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250641,2025-08-31,2025-08,Blinkit daily essentials,476.83,Expense,Debit Card,Food,Blinkit
+TXN20250642,2025-08-31,2025-08,Chai Point tea and snacks,448.12,Expense,Debit Card,Food,Chai Point
+TXN20250643,2025-08-31,2025-08,Zomato snacks delivery,249.66,Expense,Cash,Food,Zomato
+TXN20250644,2025-08-31,2025-08,Zomato snacks delivery,137.77,Expense,UPI,Food,Zomato
+TXN20250645,2025-08-31,2025-08,Flipkart kitchenware,490.2,Expense,Debit Card,Shopping,Flipkart
+TXN20250646,2025-08-31,2025-08,Month-end electricity and utility settlement,1530.41,Expense,UPI,Utilities,Tata Power
+TXN20250647,2025-09-01,2025-09,Monthly house rent transfer,18500.0,Expense,UPI,Rent,NoBroker Pay
+TXN20250648,2025-09-01,2025-09,Flipkart fashion order,269.0,Expense,UPI,Shopping,Flipkart
+TXN20250649,2025-09-01,2025-09,IRCTC Tatkal reservation,848.57,Expense,Debit Card,Travel,IRCTC
+TXN20250650,2025-09-01,2025-09,IndianOil highway fuel,465.85,Expense,Debit Card,Travel,IndianOil
+TXN20250651,2025-09-01,2025-09,POS PURCHASE LOCAL MART 4412,271.54,Expense,Credit Card,Uncategorised,Local Store
+TXN20250652,2025-09-02,2025-09,Myntra clothing purchase,994.22,Expense,UPI,Shopping,Myntra
+TXN20250653,2025-09-02,2025-09,Reliance Digital gadget purchase,592.61,Expense,UPI,Shopping,Reliance Digital
+TXN20250654,2025-09-03,2025-09,DMart monthly groceries,426.45,Expense,Debit Card,Food,DMart
+TXN20250655,2025-09-03,2025-09,Apollo Pharmacy medicines,1236.7,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250656,2025-09-03,2025-09,Key maker and repairs,1294.31,Expense,UPI,Others,Local Service
+TXN20250657,2025-09-03,2025-09,Amazon home essentials,1460.66,Expense,UPI,Shopping,Amazon India
+TXN20250658,2025-09-04,2025-09,Haldiram's family meal,311.78,Expense,UPI,Food,Haldiram's
+TXN20250659,2025-09-04,2025-09,Zomato dinner order,212.02,Expense,Credit Card,Food,Zomato
+TXN20250660,2025-09-04,2025-09,Ajio apparel shopping,801.53,Expense,UPI,Shopping,Ajio
+TXN20250661,2025-09-05,2025-09,Metro daily travel,1251.87,Expense,Cash,Travel,Delhi Metro
+TXN20250662,2025-09-05,2025-09,JioFiber broadband monthly plan,1352.69,Expense,Debit Card,Utilities,Jio Fiber
+TXN20250663,2025-09-07,2025-09,DMart household food items,190.94,Expense,Debit Card,Food,DMart
+TXN20250664,2025-09-07,2025-09,Swiggy food order,397.18,Expense,UPI,Food,Swiggy
+TXN20250665,2025-09-08,2025-09,Blinkit quick groceries,213.8,Expense,Debit Card,Food,Blinkit
+TXN20250666,2025-09-08,2025-09,Swiggy Instamart groceries,454.78,Expense,UPI,Food,Swiggy
+TXN20250667,2025-09-08,2025-09,Swiggy food order,337.48,Expense,UPI,Food,Swiggy
+TXN20250668,2025-09-08,2025-09,Tata 1mg medicine order,165.54,Expense,Credit Card,Healthcare,Tata 1mg
+TXN20250669,2025-09-08,2025-09,Amazon electronics accessory,1259.99,Expense,UPI,Shopping,Amazon India
+TXN20250670,2025-09-08,2025-09,IndiGo web check-in baggage,188.9,Expense,UPI,Travel,IndiGo Airlines
+TXN20250671,2025-09-09,2025-09,Haldiram's sweets and snacks,165.85,Expense,Cash,Food,Haldiram's
+TXN20250672,2025-09-10,2025-09,Swiggy food order,592.29,Expense,UPI,Food,Swiggy
+TXN20250673,2025-09-10,2025-09,1mg health checkup,665.12,Expense,UPI,Healthcare,Tata 1mg
+TXN20250674,2025-09-10,2025-09,Uber cab commute,145.47,Expense,UPI,Travel,Uber India
+TXN20250675,2025-09-10,2025-09,UPI/P2P/TRANSFER/REF88412,1497.78,Expense,Debit Card,Uncategorised,Unknown Merchant
+TXN20250676,2025-09-11,2025-09,BigBasket weekly groceries,474.61,Expense,UPI,Food,BigBasket
+TXN20250677,2025-09-12,2025-09,Chai Point tea and snacks,409.57,Expense,UPI,Food,Chai Point
+TXN20250678,2025-09-12,2025-09,Haldiram's family meal,365.27,Expense,Cash,Food,Haldiram's
+TXN20250679,2025-09-12,2025-09,Nykaa grooming kit,656.89,Expense,UPI,Shopping,Nykaa
+TXN20250680,2025-09-12,2025-09,UPI/P2P/TRANSFER/REF88412,1815.85,Expense,UPI,Uncategorised,Unknown Merchant
+TXN20250681,2025-09-13,2025-09,Decathlon sports gear,616.83,Expense,UPI,Shopping,Decathlon India
+TXN20250682,2025-09-13,2025-09,Refund - Myntra size exchange return,1558.97,Refund,Debit Card,Shopping,Myntra
+TXN20250683,2025-09-14,2025-09,Haldiram's family meal,419.16,Expense,UPI,Food,Haldiram's
+TXN20250684,2025-09-14,2025-09,Refund - Uber fare adjustment credit,180.0,Refund,UPI,Travel,Uber India
+TXN20250685,2025-09-15,2025-09,PharmEasy prescription refill,190.41,Expense,UPI,Healthcare,PharmEasy
+TXN20250686,2025-09-16,2025-09,DMart monthly groceries,347.24,Expense,UPI,Food,DMart
+TXN20250687,2025-09-16,2025-09,IRCTC train ticket booking,635.27,Expense,Debit Card,Travel,IRCTC
+TXN20250688,2025-09-17,2025-09,Chai Point tea and snacks,229.83,Expense,UPI,Food,Chai Point
+TXN20250689,2025-09-18,2025-09,PVR IMAX ticket,568.92,Expense,UPI,Entertainment,PVR Cinemas
+TXN20250690,2025-09-18,2025-09,MISC CARD SWIPE TXN 9012,2063.33,Expense,Debit Card,Uncategorised,Misc Vendor
+TXN20250691,2025-09-18,2025-09,QR PAY MERCHANT 3182,2180.44,Expense,UPI,Uncategorised,QR Merchant
+TXN20250692,2025-09-20,2025-09,Refund - IRCTC train ticket cancellation,1439.53,Refund,Credit Card,Travel,IRCTC
+TXN20250693,2025-09-21,2025-09,Coursera data analytics track,976.34,Expense,Debit Card,Education,Coursera
+TXN20250694,2025-09-21,2025-09,Haldiram's sweets and snacks,308.73,Expense,UPI,Food,Haldiram's
+TXN20250695,2025-09-21,2025-09,Zomato dinner order,369.65,Expense,UPI,Food,Zomato
+TXN20250696,2025-09-22,2025-09,Swiggy lunch delivery,274.64,Expense,UPI,Food,Swiggy
+TXN20250697,2025-09-22,2025-09,Metro smart card recharge,793.95,Expense,UPI,Travel,Delhi Metro
+TXN20250698,2025-09-24,2025-09,Haldiram's family meal,107.97,Expense,Debit Card,Food,Haldiram's
+TXN20250699,2025-09-24,2025-09,Reliance Digital gadget purchase,713.94,Expense,Credit Card,Shopping,Reliance Digital
+TXN20250700,2025-09-24,2025-09,IndianOil highway fuel,929.05,Expense,UPI,Travel,IndianOil
+TXN20250701,2025-09-24,2025-09,Rapido bike taxi,1001.07,Expense,UPI,Travel,Rapido
+TXN20250702,2025-09-24,2025-09,Rapido bike taxi,421.58,Expense,Credit Card,Travel,Rapido
+TXN20250703,2025-09-25,2025-09,Blinkit daily essentials,154.05,Expense,Credit Card,Food,Blinkit
+TXN20250704,2025-09-25,2025-09,Refund - Tata 1mg out-of-stock medicine,305.79,Refund,UPI,Healthcare,Tata 1mg
+TXN20250705,2025-09-25,2025-09,Decathlon fitness apparel,500.44,Expense,UPI,Shopping,Decathlon India
+TXN20250706,2025-09-26,2025-09,Dr Lal PathLabs blood test,273.14,Expense,UPI,Healthcare,Dr Lal PathLabs
+TXN20250707,2025-09-26,2025-09,Flipkart mobile accessory,1679.52,Expense,UPI,Shopping,Flipkart
+TXN20250708,2025-09-26,2025-09,IndianOil petrol refill,968.25,Expense,UPI,Travel,IndianOil
+TXN20250709,2025-09-26,2025-09,Refund - Uber fare adjustment credit,230.54,Refund,UPI,Travel,Uber India
+TXN20250710,2025-09-26,2025-09,UPI/P2P/TRANSFER/REF88412,2449.14,Expense,UPI,Uncategorised,Unknown Merchant
+TXN20250711,2025-09-27,2025-09,BookMyShow movie tickets,291.01,Expense,Debit Card,Entertainment,BookMyShow
+TXN20250712,2025-09-27,2025-09,Chai Point evening order,85.01,Expense,Debit Card,Food,Chai Point
+TXN20250713,2025-09-27,2025-09,Uber airport drop,178.52,Expense,Unknown,Travel,Uber India
+TXN20250714,2025-09-27,2025-09,QR PAY MERCHANT 3182,725.35,Expense,Credit Card,Uncategorised,QR Merchant
+TXN20250715,2025-09-28,2025-09,Chai Point evening order,500.64,Expense,Debit Card,Food,Chai Point
+TXN20250716,2025-09-28,2025-09,DMart monthly groceries,247.49,Expense,UPI,Food,DMart
+TXN20250717,2025-09-28,2025-09,Refund - Swiggy missing item adjustment,510.11,Refund,UPI,Food,Swiggy
+TXN20250718,2025-09-29,2025-09,BigBasket weekly groceries,617.67,Expense,Credit Card,Food,BigBasket
+TXN20250719,2025-09-29,2025-09,No Description,239.59,Expense,UPI,Food,Haldiram's
+TXN20250720,2025-09-29,2025-09,Decathlon fitness apparel,1349.4,Expense,UPI,Shopping,Decathlon India
+TXN20250721,2025-09-30,2025-09,Decathlon fitness apparel,586.77,Expense,UPI,Shopping,Decathlon India
+TXN20250722,2025-09-30,2025-09,Month-end electricity and utility settlement,2032.88,Expense,UPI,Utilities,Tata Power
+TXN20250723,2025-10-01,2025-10,Zomato Gold dining,198.16,Expense,UPI,Food,Zomato
+TXN20250724,2025-10-01,2025-10,Monthly house rent transfer,18500.0,Expense,Debit Card,Rent,NoBroker Pay
+TXN20250725,2025-10-01,2025-10,Amazon home essentials,1141.05,Expense,UPI,Shopping,Amazon India
+TXN20250726,2025-10-01,2025-10,Amazon electronics accessory,1255.04,Expense,UPI,Shopping,Amazon India
+TXN20250727,2025-10-01,2025-10,Myntra clothing purchase,4526.63,Expense,UPI,Shopping,Myntra
+TXN20250728,2025-10-01,2025-10,IndianOil highway fuel,704.41,Expense,Credit Card,Travel,IndianOil
+TXN20250729,2025-10-02,2025-10,BigBasket fruits and vegetables,174.8,Expense,UPI,Food,BigBasket
+TXN20250730,2025-10-02,2025-10,DMart household food items,146.16,Expense,Cash,Food,DMart
+TXN20250731,2025-10-02,2025-10,Zomato snacks delivery,231.12,Expense,Credit Card,Food,Zomato
+TXN20250732,2025-10-02,2025-10,Flipkart mobile accessory,698.28,Expense,Credit Card,Shopping,Flipkart
+TXN20250733,2025-10-02,2025-10,UPI/P2P/TRANSFER/REF88412,2426.71,Expense,Debit Card,Uncategorised,Unknown Merchant
+TXN20250734,2025-10-03,2025-10,Nykaa grooming kit,4183.33,Expense,UPI,Shopping,Nykaa
+TXN20250735,2025-10-04,2025-10,IRCTC train ticket booking,1206.91,Expense,Debit Card,Travel,IRCTC
+TXN20250736,2025-10-05,2025-10,Chai Point evening order,112.93,Expense,UPI,Food,Chai Point
+TXN20250737,2025-10-05,2025-10,Refund - Uber fare adjustment credit,294.55,Refund,UPI,Travel,Uber India
+TXN20250738,2025-10-05,2025-10,POS PURCHASE LOCAL MART 4412,1815.03,Expense,Cash,Uncategorised,Local Store
+TXN20250739,2025-10-06,2025-10,BigBasket fruits and vegetables,476.36,Expense,UPI,Food,BigBasket
+TXN20250740,2025-10-06,2025-10,Blinkit quick groceries,515.48,Expense,UPI,Food,Blinkit
+TXN20250741,2025-10-06,2025-10,Chai Point evening order,200.55,Expense,Debit Card,Food,Chai Point
+TXN20250742,2025-10-06,2025-10,Swiggy Instamart groceries,242.95,Expense,UPI,Food,Swiggy
+TXN20250743,2025-10-06,2025-10,IRCTC train ticket booking,209.15,Expense,Credit Card,Travel,IRCTC
+TXN20250744,2025-10-07,2025-10,PVR movie and popcorn,305.54,Expense,Credit Card,Entertainment,PVR Cinemas
+TXN20250745,2025-10-07,2025-10,Swiggy Instamart groceries,448.93,Expense,UPI,Food,Swiggy
+TXN20250746,2025-10-08,2025-10,BigBasket fruits and vegetables,177.1,Expense,UPI,Food,BigBasket
+TXN20250747,2025-10-08,2025-10,BigBasket weekly groceries,427.03,Expense,Credit Card,Food,BigBasket
+TXN20250748,2025-10-08,2025-10,Myntra clothing purchase,918.66,Expense,UPI,Shopping,Myntra
+TXN20250749,2025-10-09,2025-10,Exam prep workbook,932.93,Expense,Credit Card,Education,Amazon Books
+TXN20250750,2025-10-09,2025-10,IndiGo domestic flight booking,121.12,Expense,UPI,Travel,IndiGo Airlines
+TXN20250751,2025-10-10,2025-10,Rapido bike taxi,478.95,Expense,Credit Card,Travel,Rapido
+TXN20250752,2025-10-10,2025-10,BESCOM electricity bill,1612.84,Expense,UPI,Utilities,BESCOM
+TXN20250753,2025-10-11,2025-10,BigBasket fruits and vegetables,265.78,Expense,Debit Card,Food,BigBasket
+TXN20250754,2025-10-11,2025-10,Ajio apparel shopping,1160.98,Expense,UPI,Shopping,Ajio
+TXN20250755,2025-10-11,2025-10,Decathlon sports gear,6883.05,Expense,UPI,Shopping,Decathlon India
+TXN20250756,2025-10-11,2025-10,IRCTC Tatkal reservation,108.09,Expense,Credit Card,Travel,IRCTC
+TXN20250757,2025-10-11,2025-10,Uber auto ride,541.24,Expense,UPI,Travel,Uber India
+TXN20250758,2025-10-12,2025-10,BookMyShow movie tickets,178.8,Expense,UPI,Entertainment,BookMyShow
+TXN20250759,2025-10-12,2025-10,Haldiram's family meal,614.28,Expense,Credit Card,Food,Haldiram's
+TXN20250760,2025-10-13,2025-10,Amazon Prime subscription,208.12,Expense,Debit Card,Entertainment,Amazon Prime
+TXN20250761,2025-10-13,2025-10,Haldiram's family meal,592.35,Expense,Cash,Food,Haldiram's
+TXN20250762,2025-10-13,2025-10,Swiggy food order,390.87,Expense,Cash,Food,Swiggy
+TXN20250763,2025-10-13,2025-10,Myntra clothing purchase,1212.8,Expense,UPI,Shopping,Myntra
+TXN20250764,2025-10-14,2025-10,Amazon home essentials,907.33,Expense,UPI,Shopping,Amazon India
+TXN20250765,2025-10-14,2025-10,Ola office cab,1062.49,Expense,UPI,Travel,Ola Cabs
+TXN20250766,2025-10-15,2025-10,Apollo Pharmacy medicines,464.52,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250767,2025-10-16,2025-10,Zomato Gold dining,313.9,Expense,Debit Card,Food,Zomato
+TXN20250768,2025-10-16,2025-10,Myntra footwear order,5071.61,Expense,UPI,Shopping,Myntra
+TXN20250769,2025-10-17,2025-10,Swiggy Instamart groceries,111.64,Expense,Cash,Food,Swiggy
+TXN20250770,2025-10-17,2025-10,Refund - Amazon India returned item,638.68,Refund,Credit Card,Shopping,Amazon India
+TXN20250771,2025-10-18,2025-10,Flipkart fashion order,863.92,Expense,Credit Card,Shopping,Flipkart
+TXN20250772,2025-10-18,2025-10,Myntra clothing purchase,5001.83,Expense,Credit Card,Shopping,Myntra
+TXN20250773,2025-10-19,2025-10,Refund - BookMyShow event cancelled,308.52,Refund,Debit Card,Entertainment,BookMyShow
+TXN20250774,2025-10-19,2025-10,Swiggy Instamart groceries,460.45,Expense,Debit Card,Food,Swiggy
+TXN20250775,2025-10-19,2025-10,India Post speed post,614.8,Expense,UPI,Others,India Post
+TXN20250776,2025-10-19,2025-10,IndianOil highway fuel,199.52,Expense,UPI,Travel,IndianOil
+TXN20250777,2025-10-20,2025-10,Refund - BookMyShow event cancelled,283.18,Refund,Debit Card,Entertainment,BookMyShow
+TXN20250778,2025-10-20,2025-10,Metro smart card recharge,273.53,Expense,UPI,Travel,Delhi Metro
+TXN20250779,2025-10-20,2025-10,Metro daily travel,534.97,Expense,UPI,Travel,Delhi Metro
+TXN20250780,2025-10-21,2025-10,Haldiram's sweets and snacks,507.59,Expense,Cash,Food,Haldiram's
+TXN20250781,2025-10-21,2025-10,PharmEasy lab test,1220.56,Expense,UPI,Healthcare,PharmEasy
+TXN20250782,2025-10-21,2025-10,Uber airport drop,599.89,Expense,Cash,Travel,Uber India
+TXN20250783,2025-10-21,2025-10,ATM CASH WDL CHG 0412,1879.01,Expense,UPI,Uncategorised,ATM Cash
+TXN20250784,2025-10-22,2025-10,Ajio apparel shopping,712.53,Expense,UPI,Shopping,Ajio
+TXN20250785,2025-10-22,2025-10,Decathlon fitness apparel,6285.88,Expense,UPI,Shopping,Decathlon India
+TXN20250786,2025-10-22,2025-10,Flipkart fashion order,791.24,Expense,UPI,Shopping,Flipkart
+TXN20250787,2025-10-22,2025-10,Refund - Myntra size exchange return,1417.29,Refund,Debit Card,Shopping,Myntra
+TXN20250788,2025-10-23,2025-10,DMart household food items,112.16,Expense,UPI,Food,DMart
+TXN20250789,2025-10-23,2025-10,Haldiram's sweets and snacks,573.55,Expense,UPI,Food,Haldiram's
+TXN20250790,2025-10-24,2025-10,Zomato snacks delivery,368.19,Expense,Credit Card,Food,Zomato
+TXN20250791,2025-10-24,2025-10,Flipkart kitchenware,1098.33,Expense,UPI,Shopping,Flipkart
+TXN20250792,2025-10-24,2025-10,Home Wi-Fi renewal,1344.72,Expense,UPI,Utilities,ACT Fibernet
+TXN20250793,2025-10-26,2025-10,Blinkit quick groceries,384.08,Expense,UPI,Food,Blinkit
+TXN20250794,2025-10-26,2025-10,Blinkit quick groceries,175.09,Expense,Debit Card,Food,Blinkit
+TXN20250795,2025-10-26,2025-10,DMart monthly groceries,178.32,Expense,UPI,Food,DMart
+TXN20250796,2025-10-26,2025-10,Ajio casual wear,776.85,Expense,Credit Card,Shopping,Ajio
+TXN20250797,2025-10-26,2025-10,Ola city ride,456.49,Expense,Debit Card,Travel,Ola Cabs
+TXN20250798,2025-10-27,2025-10,Myntra footwear order,1706.06,Expense,Debit Card,Shopping,Myntra
+TXN20250799,2025-10-27,2025-10,Home power bill UPI,1325.08,Expense,Credit Card,Utilities,BESCOM
+TXN20250800,2025-10-27,2025-10,BESCOM electricity bill,552.9,Expense,UPI,Utilities,BESCOM
+TXN20250801,2025-10-28,2025-10,Haldiram's sweets and snacks,517.02,Expense,UPI,Food,Haldiram's
+TXN20250802,2025-10-29,2025-10,Blinkit quick groceries,461.88,Expense,Debit Card,Food,Blinkit
+TXN20250803,2025-10-29,2025-10,Chai Point tea and snacks,429.53,Expense,UPI,Food,Chai Point
+TXN20250804,2025-10-29,2025-10,IndianOil highway fuel,1135.67,Expense,Credit Card,Travel,IndianOil
+TXN20250805,2025-10-31,2025-10,Zomato dinner order,537.1,Expense,Credit Card,Food,Zomato
+TXN20250806,2025-10-31,2025-10,Amazon India online order,770.22,Expense,Debit Card,Shopping,Amazon India
+TXN20250807,2025-10-31,2025-10,Month-end electricity and utility settlement,1444.7,Expense,UPI,Utilities,Tata Power
+TXN20250808,2025-11-01,2025-11,Monthly house rent transfer,18500.0,Expense,UPI,Rent,NoBroker Pay
+TXN20250809,2025-11-01,2025-11,Ajio casual wear,7127.58,Expense,Credit Card,Shopping,Ajio
+TXN20250810,2025-11-01,2025-11,Metro smart card recharge,138.54,Expense,Debit Card,Travel,Delhi Metro
+TXN20250811,2025-11-02,2025-11,INOX movie booking,1005.27,Expense,UPI,Entertainment,INOX Movies
+TXN20250812,2025-11-02,2025-11,BigBasket fruits and vegetables,601.28,Expense,UPI,Food,BigBasket
+TXN20250813,2025-11-02,2025-11,Myntra clothing purchase,935.13,Expense,UPI,Shopping,Myntra
+TXN20250814,2025-11-04,2025-11,Chai Point tea and snacks,335.0,Expense,UPI,Food,Chai Point
+TXN20250815,2025-11-04,2025-11,Nykaa grooming kit,5546.82,Expense,Debit Card,Shopping,Nykaa
+TXN20250816,2025-11-04,2025-11,IndiGo domestic flight booking,522.05,Expense,UPI,Travel,IndiGo Airlines
+TXN20250817,2025-11-04,2025-11,ATM CASH WDL CHG 0412,936.64,Expense,UPI,Uncategorised,ATM Cash
+TXN20250818,2025-11-05,2025-11,Refund - BookMyShow event cancelled,1016.69,Refund,Debit Card,Entertainment,BookMyShow
+TXN20250819,2025-11-05,2025-11,Swiggy lunch delivery,298.21,Expense,UPI,Food,Unknown Merchant
+TXN20250820,2025-11-05,2025-11,Nykaa personal care order,1243.72,Expense,Debit Card,Shopping,Nykaa
+TXN20250821,2025-11-06,2025-11,Blinkit quick groceries,533.94,Expense,Credit Card,Food,Blinkit
+TXN20250822,2025-11-06,2025-11,Chai Point evening order,157.34,Expense,Credit Card,Food,Chai Point
+TXN20250823,2025-11-06,2025-11,DMart monthly groceries,343.29,Expense,Debit Card,Food,DMart
+TXN20250824,2025-11-06,2025-11,Haldiram's family meal,336.01,Expense,UPI,Food,Haldiram's
+TXN20250825,2025-11-06,2025-11,Diagnostic lab screening,1062.72,Expense,UPI,Healthcare,Dr Lal PathLabs
+TXN20250826,2025-11-06,2025-11,Flipkart fashion order,6436.31,Expense,Debit Card,Shopping,Flipkart
+TXN20250827,2025-11-06,2025-11,Myntra footwear order,443.4,Expense,Debit Card,Shopping,Myntra
+TXN20250828,2025-11-07,2025-11,Amazon home essentials,4551.98,Expense,UPI,Shopping,Amazon India
+TXN20250829,2025-11-07,2025-11,Flipkart kitchenware,4788.85,Expense,Credit Card,Shopping,Flipkart
+TXN20250830,2025-11-08,2025-11,Haldiram's sweets and snacks,181.71,Expense,UPI,Food,Haldiram's
+TXN20250831,2025-11-09,2025-11,Blinkit quick groceries,340.14,Expense,UPI,Food,Blinkit
+TXN20250832,2025-11-09,2025-11,Haldiram's family meal,433.92,Expense,Cash,Food,Haldiram's
+TXN20250833,2025-11-10,2025-11,Chai Point tea and snacks,200.84,Expense,Debit Card,Food,Chai Point
+TXN20250834,2025-11-10,2025-11,DMart household food items,383.19,Expense,Debit Card,Food,DMart
+TXN20250835,2025-11-10,2025-11,Swiggy food order,271.85,Expense,Credit Card,Food,Swiggy
+TXN20250836,2025-11-10,2025-11,Document courier charges,629.27,Expense,UPI,Others,BlueDart
+TXN20250837,2025-11-11,2025-11,Coursera data analytics track,1677.88,Expense,UPI,Education,Unknown Merchant
+TXN20250838,2025-11-11,2025-11,IndiGo domestic flight booking,1272.59,Expense,Debit Card,Travel,IndiGo Airlines
+TXN20250839,2025-11-11,2025-11,Home power bill UPI,417.91,Expense,UPI,Utilities,BESCOM
+TXN20250840,2025-11-12,2025-11,Haldiram's sweets and snacks,308.86,Expense,UPI,Food,Haldiram's
+TXN20250841,2025-11-12,2025-11,IRCTC Tatkal reservation,284.76,Expense,UPI,Travel,IRCTC
+TXN20250842,2025-11-13,2025-11,Refund - Zomato cancelled restaurant order,527.49,Refund,UPI,Food,Zomato
+TXN20250843,2025-11-13,2025-11,BlueDart courier parcel,1055.03,Expense,UPI,Others,BlueDart
+TXN20250844,2025-11-13,2025-11,Metro daily travel,1253.26,Expense,UPI,Travel,Delhi Metro
+TXN20250845,2025-11-13,2025-11,Airtel prepaid recharge,1305.82,Expense,UPI,Utilities,Airtel
+TXN20250846,2025-11-14,2025-11,DMart monthly groceries,154.18,Expense,UPI,Food,DMart
+TXN20250847,2025-11-14,2025-11,DMart monthly groceries,149.88,Expense,UPI,Food,DMart
+TXN20250848,2025-11-14,2025-11,Practo doctor consultation,1218.39,Expense,Credit Card,Healthcare,Practo
+TXN20250849,2025-11-14,2025-11,Nykaa personal care order,558.24,Expense,UPI,Shopping,Nykaa
+TXN20250850,2025-11-14,2025-11,Ola city ride,1201.29,Expense,UPI,Travel,Ola Cabs
+TXN20250851,2025-11-15,2025-11,BigBasket fruits and vegetables,280.71,Expense,Debit Card,Food,BigBasket
+TXN20250852,2025-11-15,2025-11,Jio mobile recharge,843.83,Expense,UPI,Utilities,Jio Fiber
+TXN20250853,2025-11-16,2025-11,Nykaa personal care order,875.16,Expense,UPI,Shopping,Nykaa
+TXN20250854,2025-11-16,2025-11,IRCTC train ticket booking,596.73,Expense,Debit Card,Travel,IRCTC
+TXN20250855,2025-11-16,2025-11,Home power bill UPI,1473.58,Expense,UPI,Utilities,BESCOM
+TXN20250856,2025-11-17,2025-11,BigBasket fruits and vegetables,197.83,Expense,UPI,Food,BigBasket
+TXN20250857,2025-11-17,2025-11,Chai Point evening order,569.52,Expense,Debit Card,Food,Chai Point
+TXN20250858,2025-11-17,2025-11,Urban Company AC service,1193.68,Expense,UPI,Others,Urban Company
+TXN20250859,2025-11-17,2025-11,Tata Power electricity bill,746.04,Expense,UPI,Utilities,Tata Power
+TXN20250860,2025-11-19,2025-11,DMart monthly groceries,334.09,Expense,Credit Card,Food,DMart
+TXN20250861,2025-11-19,2025-11,Ajio casual wear,3856.01,Expense,UPI,Shopping,Ajio
+TXN20250862,2025-11-19,2025-11,Refund - Uber fare adjustment credit,148.48,Refund,UPI,Travel,Uber India
+TXN20250863,2025-11-20,2025-11,BookMyShow movie tickets,893.14,Expense,Credit Card,Entertainment,BookMyShow
+TXN20250864,2025-11-20,2025-11,Key maker and repairs,765.26,Expense,UPI,Others,Local Service
+TXN20250865,2025-11-20,2025-11,Amazon India online order,697.3,Expense,Debit Card,Shopping,Amazon India
+TXN20250866,2025-11-20,2025-11,Flipkart kitchenware,1220.8,Expense,Credit Card,Shopping,Flipkart
+TXN20250867,2025-11-21,2025-11,INOX weekend cinema,150.98,Expense,UPI,Entertainment,INOX Movies
+TXN20250868,2025-11-21,2025-11,INOX movie booking,950.99,Expense,Debit Card,Entertainment,INOX Movies
+TXN20250869,2025-11-21,2025-11,DMart monthly groceries,591.34,Expense,Credit Card,Food,DMart
+TXN20250870,2025-11-21,2025-11,Amazon home essentials,1316.67,Expense,UPI,Shopping,Amazon India
+TXN20250871,2025-11-22,2025-11,Udemy Power BI bootcamp,471.12,Expense,Debit Card,Education,Udemy
+TXN20250872,2025-11-22,2025-11,Unacademy test series,1596.6,Expense,UPI,Education,Unacademy
+TXN20250873,2025-11-22,2025-11,Chai Point tea and snacks,265.31,Expense,Debit Card,Food,Chai Point
+TXN20250874,2025-11-22,2025-11,DMart household food items,395.62,Expense,UPI,Food,DMart
+TXN20250875,2025-11-22,2025-11,Amazon India online order,1561.21,Expense,Unknown,Shopping,Amazon India
+TXN20250876,2025-11-23,2025-11,BigBasket fruits and vegetables,289.67,Expense,UPI,Food,BigBasket
+TXN20250877,2025-11-23,2025-11,Haldiram's sweets and snacks,545.21,Expense,UPI,Food,Haldiram's
+TXN20250878,2025-11-23,2025-11,POS PURCHASE LOCAL MART 4412,889.33,Expense,UPI,Uncategorised,Local Store
+TXN20250879,2025-11-24,2025-11,Blinkit quick groceries,334.22,Expense,Credit Card,Food,Blinkit
+TXN20250880,2025-11-24,2025-11,Laundry and ironing bill,1353.73,Expense,UPI,Others,Unknown Merchant
+TXN20250881,2025-11-24,2025-11,IRCTC train ticket booking,1129.59,Expense,Credit Card,Travel,IRCTC
+TXN20250882,2025-11-25,2025-11,Spotify music plan,794.04,Expense,UPI,Entertainment,Spotify India
+TXN20250883,2025-11-25,2025-11,Blinkit quick groceries,82.55,Expense,UPI,Food,Blinkit
+TXN20250884,2025-11-25,2025-11,Haldiram's sweets and snacks,357.17,Expense,Credit Card,Food,Haldiram's
+TXN20250885,2025-11-26,2025-11,DMart monthly groceries,391.19,Expense,UPI,Food,DMart
+TXN20250886,2025-11-26,2025-11,Ajio apparel shopping,1017.38,Expense,UPI,Shopping,Ajio
+TXN20250887,2025-11-26,2025-11,IndiGo web check-in baggage,1051.87,Expense,Debit Card,Travel,IndiGo Airlines
+TXN20250888,2025-11-26,2025-11,Ola office cab,575.87,Expense,Debit Card,Travel,Ola Cabs
+TXN20250889,2025-11-28,2025-11,DMart household food items,366.11,Expense,UPI,Food,DMart
+TXN20250890,2025-11-28,2025-11,Myntra footwear order,6532.82,Expense,UPI,Shopping,Myntra
+TXN20250891,2025-11-28,2025-11,Ola office cab,224.31,Expense,Debit Card,Travel,Ola Cabs
+TXN20250892,2025-11-28,2025-11,Airtel postpaid mobile bill,1168.23,Expense,UPI,Utilities,Airtel
+TXN20250893,2025-11-29,2025-11,Amazon electronics accessory,256.19,Expense,UPI,Shopping,Amazon India
+TXN20250894,2025-11-29,2025-11,Reliance Digital cables,900.5,Expense,UPI,Shopping,Reliance Digital
+TXN20250895,2025-11-29,2025-11,Rapido short commute,244.33,Expense,Credit Card,Travel,Rapido
+TXN20250896,2025-11-30,2025-11,Apollo wellness purchase,944.11,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250897,2025-11-30,2025-11,MISC CARD SWIPE TXN 9012,1347.5,Expense,Credit Card,Uncategorised,Misc Vendor
+TXN20250898,2025-11-30,2025-11,Month-end electricity and utility settlement,1727.96,Expense,UPI,Utilities,Tata Power
+TXN20250899,2025-12-01,2025-12,Blinkit daily essentials,516.48,Expense,UPI,Food,Blinkit
+TXN20250900,2025-12-01,2025-12,Monthly house rent transfer,18500.0,Expense,Debit Card,Rent,NoBroker Pay
+TXN20250901,2025-12-01,2025-12,Ajio casual wear,1195.33,Expense,UPI,Shopping,Ajio
+TXN20250902,2025-12-02,2025-12,Nykaa personal care order,285.63,Expense,Debit Card,Shopping,Nykaa
+TXN20250903,2025-12-02,2025-12,IndianOil highway fuel,5824.3,Expense,UPI,Travel,IndianOil
+TXN20250904,2025-12-03,2025-12,Amazon electronics accessory,1128.41,Expense,Debit Card,Shopping,Amazon India
+TXN20250905,2025-12-03,2025-12,Indane gas booking,479.87,Expense,UPI,Utilities,Indane Gas
+TXN20250906,2025-12-04,2025-12,Decathlon sports gear,1547.43,Expense,UPI,Shopping,Decathlon India
+TXN20250907,2025-12-05,2025-12,DMart monthly groceries,611.11,Expense,Debit Card,Food,DMart
+TXN20250908,2025-12-05,2025-12,Decathlon sports gear,960.98,Expense,UPI,Shopping,Decathlon India
+TXN20250909,2025-12-05,2025-12,Ola city ride,322.55,Expense,Credit Card,Travel,Ola Cabs
+TXN20250910,2025-12-05,2025-12,Refund - Uber fare adjustment credit,310.85,Refund,UPI,Travel,Uber India
+TXN20250911,2025-12-06,2025-12,Zomato dinner order,361.13,Expense,Credit Card,Food,Zomato
+TXN20250912,2025-12-06,2025-12,Zomato Gold dining,600.72,Expense,UPI,Food,Zomato
+TXN20250913,2025-12-06,2025-12,Ola office cab,333.78,Expense,UPI,Travel,Ola Cabs
+TXN20250914,2025-12-06,2025-12,UPI/P2P/TRANSFER/REF88412,2134.55,Expense,UPI,Uncategorised,Unknown Merchant
+TXN20250915,2025-12-06,2025-12,Indane LPG cylinder refill,1321.99,Expense,UPI,Utilities,Indane Gas
+TXN20250916,2025-12-07,2025-12,BigBasket fruits and vegetables,129.65,Expense,UPI,Food,BigBasket
+TXN20250917,2025-12-07,2025-12,Ajio casual wear,315.78,Expense,Credit Card,Shopping,Ajio
+TXN20250918,2025-12-08,2025-12,PVR IMAX ticket,357.81,Expense,UPI,Entertainment,PVR Cinemas
+TXN20250919,2025-12-08,2025-12,DMart monthly groceries,480.9,Expense,Debit Card,Food,DMart
+TXN20250920,2025-12-08,2025-12,Refund - Flipkart order cancellation,1293.19,Refund,UPI,Shopping,Flipkart
+TXN20250921,2025-12-08,2025-12,IMPS/REF/771230/PAYMENT,1785.06,Expense,Debit Card,Uncategorised,IMPS Transfer
+TXN20250922,2025-12-09,2025-12,BigBasket weekly groceries,108.66,Expense,UPI,Food,BigBasket
+TXN20250923,2025-12-09,2025-12,Swiggy Instamart groceries,101.94,Expense,UPI,Food,Swiggy
+TXN20250924,2025-12-09,2025-12,UPI/P2P/TRANSFER/REF88412,1488.35,Expense,Credit Card,Uncategorised,Unknown Merchant
+TXN20250925,2025-12-10,2025-12,BigBasket weekly groceries,288.37,Expense,UPI,Food,BigBasket
+TXN20250926,2025-12-10,2025-12,Haldiram's family meal,188.48,Expense,Debit Card,Food,Haldiram's
+TXN20250927,2025-12-10,2025-12,Uber airport drop,799.85,Expense,Cash,Travel,Uber India
+TXN20250928,2025-12-11,2025-12,BigBasket fruits and vegetables,596.62,Expense,Cash,Food,BigBasket
+TXN20250929,2025-12-11,2025-12,Haldiram's family meal,352.1,Expense,Debit Card,Food,Haldiram's
+TXN20250930,2025-12-11,2025-12,Haldiram's family meal,597.8,Expense,Debit Card,Food,Haldiram's
+TXN20250931,2025-12-11,2025-12,Haldiram's sweets and snacks,535.26,Expense,UPI,Food,Haldiram's
+TXN20250932,2025-12-11,2025-12,Zomato dinner order,395.35,Expense,UPI,Food,Zomato
+TXN20250933,2025-12-12,2025-12,JioFiber broadband monthly plan,1293.23,Expense,UPI,Utilities,Jio Fiber
+TXN20250934,2025-12-13,2025-12,BookMyShow movie tickets,615.61,Expense,Credit Card,Entertainment,BookMyShow
+TXN20250935,2025-12-13,2025-12,Chai Point evening order,454.19,Expense,UPI,Food,Chai Point
+TXN20250936,2025-12-13,2025-12,Amazon home essentials,1397.91,Expense,UPI,Shopping,Amazon India
+TXN20250937,2025-12-14,2025-12,Amazon electronics accessory,1482.43,Expense,Credit Card,Shopping,Amazon India
+TXN20250938,2025-12-14,2025-12,IndiGo domestic flight booking,761.28,Expense,UPI,Travel,IndiGo Airlines
+TXN20250939,2025-12-15,2025-12,Metro daily travel,5398.92,Expense,Credit Card,Travel,Delhi Metro
+TXN20250940,2025-12-15,2025-12,IndiGo domestic flight booking,1115.72,Expense,Cash,Travel,IndiGo Airlines
+TXN20250941,2025-12-16,2025-12,Swiggy lunch delivery,412.43,Expense,Debit Card,Food,Swiggy
+TXN20250942,2025-12-16,2025-12,Document courier charges,1158.3,Expense,Debit Card,Others,BlueDart
+TXN20250943,2025-12-16,2025-12,IndiGo domestic flight booking,3494.61,Expense,Debit Card,Travel,IndiGo Airlines
+TXN20250944,2025-12-17,2025-12,Udemy Python SQL course,1081.28,Expense,UPI,Education,Udemy
+TXN20250945,2025-12-17,2025-12,DMart household food items,119.36,Expense,Debit Card,Food,DMart
+TXN20250946,2025-12-17,2025-12,Haldiram's family meal,180.97,Expense,UPI,Food,Haldiram's
+TXN20250947,2025-12-17,2025-12,Apollo wellness purchase,639.23,Expense,Credit Card,Healthcare,Apollo Pharmacy
+TXN20250948,2025-12-17,2025-12,Refund - Amazon India returned item,1400.94,Refund,Credit Card,Shopping,Amazon India
+TXN20250949,2025-12-18,2025-12,Chai Point evening order,444.09,Expense,Credit Card,Food,Chai Point
+TXN20250950,2025-12-18,2025-12,Apollo wellness purchase,1235.33,Expense,UPI,Healthcare,Apollo Pharmacy
+TXN20250951,2025-12-18,2025-12,Amazon India online order,331.4,Expense,Credit Card,Shopping,Amazon India
+TXN20250952,2025-12-18,2025-12,IRCTC train ticket booking,1103.82,Expense,UPI,Travel,IRCTC
+TXN20250953,2025-12-18,2025-12,IRCTC train ticket booking,1183.82,Expense,UPI,Travel,IRCTC
+TXN20250954,2025-12-19,2025-12,Haldiram's family meal,490.82,Expense,Debit Card,Food,Haldiram's
+TXN20250955,2025-12-19,2025-12,Dr Lal PathLabs blood test,639.66,Expense,UPI,Healthcare,Dr Lal PathLabs
+TXN20250956,2025-12-20,2025-12,Crossword study material,1154.12,Expense,UPI,Education,Crossword
+TXN20250957,2025-12-20,2025-12,Crossword technical books,632.02,Expense,UPI,Education,Crossword
+TXN20250958,2025-12-20,2025-12,BigBasket weekly groceries,101.57,Expense,Credit Card,Food,BigBasket
+TXN20250959,2025-12-20,2025-12,Chai Point tea and snacks,87.0,Expense,UPI,Food,Chai Point
+TXN20250960,2025-12-20,2025-12,Chai Point tea and snacks,273.69,Expense,UPI,Food,Chai Point
+TXN20250961,2025-12-20,2025-12,Haldiram's sweets and snacks,487.76,Expense,UPI,Food,Haldiram's
+TXN20250962,2025-12-20,2025-12,Ajio apparel shopping,1052.25,Expense,Debit Card,Shopping,Ajio
+TXN20250963,2025-12-20,2025-12,Myntra clothing purchase,684.75,Expense,Debit Card,Shopping,Myntra
+TXN20250964,2025-12-20,2025-12,Rapido short commute,218.99,Expense,UPI,Travel,Rapido
+TXN20250965,2025-12-21,2025-12,Spotify music plan,943.28,Expense,UPI,Entertainment,Spotify India
+TXN20250966,2025-12-21,2025-12,Decathlon sports gear,1190.4,Expense,UPI,Shopping,Decathlon India
+TXN20250967,2025-12-21,2025-12,Metro daily travel,1020.71,Expense,UPI,Travel,Delhi Metro
+TXN20250968,2025-12-21,2025-12,Ola office cab,448.39,Expense,Debit Card,Travel,Ola Cabs
+TXN20250969,2025-12-22,2025-12,Refund - Myntra size exchange return,1148.27,Refund,Debit Card,Shopping,Myntra
+TXN20250970,2025-12-23,2025-12,DMart household food items,528.19,Expense,Credit Card,Food,DMart
+TXN20250971,2025-12-23,2025-12,Haldiram's sweets and snacks,577.44,Expense,UPI,Food,Haldiram's
+TXN20250972,2025-12-24,2025-12,Refund - Amazon India returned item,1971.28,Refund,Credit Card,Shopping,Amazon India
+TXN20250973,2025-12-24,2025-12,Decathlon fitness apparel,1219.84,Expense,Cash,Shopping,Decathlon India
+TXN20250974,2025-12-24,2025-12,Flipkart kitchenware,1493.12,Expense,Credit Card,Shopping,Flipkart
+TXN20250975,2025-12-25,2025-12,DMart monthly groceries,452.92,Expense,UPI,Food,DMart
+TXN20250976,2025-12-25,2025-12,Uber airport drop,843.22,Expense,Debit Card,Travel,Uber India
+TXN20250977,2025-12-25,2025-12,ACT Fibernet internet bill,793.22,Expense,UPI,Utilities,ACT Fibernet
+TXN20250978,2025-12-26,2025-12,Swiggy lunch delivery,523.94,Expense,UPI,Food,Swiggy
+TXN20250979,2025-12-28,2025-12,Home power bill UPI,977.43,Expense,Debit Card,Utilities,BESCOM
+TXN20250980,2025-12-29,2025-12,DMart monthly groceries,154.62,Expense,Debit Card,Food,DMart
+TXN20250981,2025-12-29,2025-12,Swiggy food order,441.23,Expense,UPI,Food,Swiggy
+TXN20250982,2025-12-29,2025-12,Ola city ride,969.6,Expense,Debit Card,Travel,Ola Cabs
+TXN20250983,2025-12-31,2025-12,Haldiram's sweets and snacks,258.78,Expense,UPI,Food,Haldiram's
+TXN20250984,2025-12-31,2025-12,Myntra clothing purchase,1672.32,Expense,UPI,Shopping,Myntra
+TXN20250985,2025-12-31,2025-12,Month-end electricity and utility settlement,2158.03,Expense,UPI,Utilities,Tata Power

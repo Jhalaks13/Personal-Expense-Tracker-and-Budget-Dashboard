@@ -1,0 +1,10 @@
+check_name,category,affected_count,action_taken,details
+raw_missing_values_scan,Audit,18,Scanned raw columns for blanks/nulls,"{'transaction_id': 0, 'transaction_date': 0, 'description': 5, 'amount': 0, 'transaction_type': 0, 'payment_method': 5, 'category': 0, 'merchant': 8}"
+exact_duplicates_removed,Deduplication,8,Removed exact duplicate rows from cleaned output and logged to duplicate_report.csv,Exact full-row duplicates removed: 8
+content_duplicates_removed,Deduplication,7,Removed content-identical duplicate rows with different IDs and logged to duplicate_report.csv,Content-only duplicates removed: 7
+invalid_records_isolated,Validation,0,Isolated invalid rows rather than silently discarding,None
+missing_description_filled,Imputation,5,Filled blank descriptions with 'No Description',Filled 5 missing description(s)
+missing_merchant_filled,Imputation,8,Filled blank merchants with 'Unknown Merchant',Filled 8 missing merchant(s)
+payment_method_standardised,Standardisation,5,Validated payment_method against allowed list; mapped missing/invalid to 'Unknown',Mapped 5 missing/invalid payment_method value(s) to 'Unknown'
+refunds_preserved,Business Rule,40,Kept positive amounts with transaction_type='Refund' for net spend separation,Preserved 40 refund transaction(s)
+uncategorised_preserved,Categorisation,50,Assigned 'Uncategorised' when no keyword rule matched,Preserved 50 uncategorised transaction(s)

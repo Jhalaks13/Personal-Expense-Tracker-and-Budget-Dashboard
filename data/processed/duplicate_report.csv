@@ -1,0 +1,16 @@
+transaction_id,transaction_date,description,amount,transaction_type,payment_method,category,merchant,duplicate_type,kept_transaction_id
+TXN20250015,2025-01-05,DMart monthly groceries,457.0,Expense,UPI,Food,DMart,Exact Duplicate,TXN20250015
+TXN20250284,2025-04-22,BookMyShow weekend show,536.35,Expense,UPI,Entertainment,BookMyShow,Exact Duplicate,TXN20250284
+TXN20250521,2025-07-15,Myntra footwear order,789.47,Expense,Credit Card,Shopping,Myntra,Exact Duplicate,TXN20250521
+TXN20250564,2025-08-01,PharmEasy lab test,1385.33,Expense,UPI,Healthcare,PharmEasy,Exact Duplicate,TXN20250564
+TXN20250566,2025-08-01,IndianOil highway fuel,665.99,Expense,UPI,Travel,IndianOil,Exact Duplicate,TXN20250566
+TXN20250620,2025-08-25,Haldiram's family meal,320.72,Expense,UPI,Food,Haldiram's,Exact Duplicate,TXN20250620
+TXN20250926,2025-12-10,Haldiram's family meal,188.48,Expense,Debit Card,Food,Haldiram's,Exact Duplicate,TXN20250926
+TXN20250978,2025-12-26,Swiggy lunch delivery,523.94,Expense,UPI,Food,Swiggy,Exact Duplicate,TXN20250978
+TXN20250986,2025-01-03,Haldiram's family meal,507.72,Expense,UPI,Food,Haldiram's,Content Duplicate,TXN20250008
+TXN20250990,2025-04-05,Metro smart card recharge,983.29,Expense,UPI,Travel,Delhi Metro,Content Duplicate,TXN20250244
+TXN20250989,2025-04-15,Swiggy Instamart groceries,87.52,Expense,UPI,Food,Swiggy,Content Duplicate,TXN20250266
+TXN20250988,2025-07-30,Ola office cab,953.19,Expense,UPI,Travel,Ola Cabs,Content Duplicate,TXN20250560
+TXN20250991,2025-09-08,Tata 1mg medicine order,165.54,Expense,Credit Card,Healthcare,Tata 1mg,Content Duplicate,TXN20250668
+TXN20250987,2025-09-21,Zomato dinner order,369.65,Expense,UPI,Food,Zomato,Content Duplicate,TXN20250695
+TXN20250992,2025-10-11,Uber auto ride,541.24,Expense,UPI,Travel,Uber India,Content Duplicate,TXN20250757

@@ -1,0 +1,15 @@
+# Core data manipulation and cleaning
+pandas
+
+# Interactive analytics dashboard and charts
+streamlit
+plotly
+
+# Oracle Database connection (supports thin mode without Instant Client)
+oracledb
+
+# Load database credentials safely from a .env file
+python-dotenv
+
+# Unit testing
+pytest
